@@ -7,9 +7,17 @@
   desde la plantilla EV-001 sin modificarla (SHA-256 verificado), con matriz de evidencia,
   scripts reproducibles y auditoría 10/10 PASS (2026-07-29). Resultado: **global 0,6197 (62 %)
   → categoría C, no recomendable sin rediseño** (peor que INCOMIX: 0,6998).
+  Además: repo git local inicializado (rama `main`, commit inicial con los 26 archivos;
+  `.gitignore` excluye `.obsidian/`).
   **Para ahorrar tokens: cargar primero `memoria/00 - Índice.md` y seguir solo los enlaces
   necesarios, en lugar de releer las extracciones completas.**
-- Próxima tarea pendiente: Emitir solicitudes de aclaración a ERCA (10 desviaciones del EV-002);
+- Próxima tarea pendiente: **push a GitHub pendiente** — remoto configurado:
+  `origin = https://github.com/Carotero-blip/P2509-Ptarit.git`. Dos intentos fallaron: el
+  credential manager de Windows tiene la cuenta INGENDESING (sin permiso sobre el repo de
+  Carotero-blip) y el login interactivo se canceló dos veces. Para reintentar: iniciar sesión
+  como Carotero-blip en la ventana de Git Credential Manager SIN cancelarla, o generar un PAT
+  (Settings → Developer settings → Tokens classic, permiso `repo`) y ejecutar
+  `git push -u origin main`. Después: emitir aclaraciones a ERCA (10 desviaciones del EV-002);
   confirmar la TRM usada (3.200 COP/USD, supuesto); verificar vigencia de la oferta ERCA
   (vence ~2026-08-07); extraer la Tabla 2 del pliego (imagen); completar la hoja `6. PFD & P&ID`.
 - Fecha de última actualización: 2026-07-29.

@@ -28,6 +28,13 @@ Del [[Proyecto P2509 PTARIT]]. Actualizar al resolver cada ítem.
 - [ ] Definir si la referencia de calidad para ambos oferentes es CTI WTB-148 (ya aplicada a
   INCOMIX y ERCA) y exigir garantía contractual de calidad de agua a ambos.
 
+## Infraestructura / entregables
+- [ ] **Push a GitHub pendiente**: repo local listo (rama `main`, commit inicial hecho,
+  `.gitignore` excluye `.obsidian/`); remoto `origin = https://github.com/Carotero-blip/P2509-Ptarit.git`.
+  Bloqueo: credencial de Windows con la cuenta INGENDESING (sin permiso sobre el repo de
+  Carotero-blip) y el login interactivo de Git Credential Manager se canceló dos veces.
+  Reintentar con login como Carotero-blip o con PAT (permiso `repo`) → `git push -u origin main`.
+
 ## Aclaraciones a elevar a oferentes
 - [ ] ERCA: 7 inconsistencias listadas en [[Oferta ERCA COT-697-26]] (Tabla 3 inviable, sin
   remoción de TDS, voltajes 460/380 V-50 Hz, aireación, DAF, MBR "anaerobio", datos de sitio).
