@@ -1,0 +1,8 @@
+# Configuración local de Obsidian (rutas de la máquina del usuario)
+.obsidian/
+# Archivos temporales de Office
+~$*.xlsx
+~$*.docx
+# Python
+__pycache__/
+*.pyc

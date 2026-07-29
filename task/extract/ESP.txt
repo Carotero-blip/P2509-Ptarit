@@ -1,0 +1,1433 @@
+PROYECTO:  P2509                     DISEÑO DE INGENIERIA  CODIGO:    P2509-PR-ESP-001
+                         INGENIERÍA CONCEPTUAL & BASICA-   REVISION:  UNO (1)
+                                                           FECHA:     MARZO 27 DE 2026
+                                         PROYECTO PTARIT   ELABORO:    C. OTERO
+                                                           REVISO:    H. ROSERO
+                  SUMINISTRO DE PLANTA DE TRATAMIENTO DE   APROBO:    R. MONTALVO
+                          AGUAS RESIDUALES INDUSTRIALES
+
+                  TÉRMINOS DE REFERENCIA
+
+PLIEGO DE CONDICIONES E INSTRUCCIONES A LOS PROPONENTES PARA:
+EL DISEÑO, FABRICACIÓN, SUMINISTRO, MONTAJE, COMISIONAMIENTO Y
+
+        PUESTA EN MARCHA DE LA PLANTA DE TRATAMIENTO DE AGUAS
+                                      RESIDUALES INDUSTRIALES.
+
+                                               PROYECTO PTARIT
+
+                                               SANTIAGO DE CALI
+                                                FEBRERO DE 2026
+
+                                                              1
+PROYECTO:          P2509                     DISEÑO DE INGENIERIA  CODIGO:    P2509-PR-ESP-001
+                                 INGENIERÍA CONCEPTUAL & BASICA-   REVISION:  UNO (1)
+              1.                                                   FECHA:     MARZO 27 DE 2026
+              2.                                 PROYECTO PTARIT   ELABORO:    C. OTERO
+              3.                                                   REVISO:    H. ROSERO
+              4.          SUMINISTRO DE PLANTA DE TRATAMIENTO DE   APROBO:    R. MONTALVO
+              5.                  AGUAS RESIDUALES INDUSTRIALES
+              6.
+              7.                                           CONTENIDO
+              8.
+              9.   INTRODUCCION ...................................................................................................................................................... 3
+              10.  DESCRIPCION DEL PROYECTO................................................................................................................................. 3
+              11.  GENERALIDADES..................................................................................................................................................... 3
+              12.  CONDICIONES AMBIENTALES EN CAJICA................................................................................................................ 3
+              13.  LUGAR DE ENTREGA DE LOS EQUIPOS ................................................................................................................... 4
+              14.  OBJETO ................................................................................................................................................................... 4
+              15.  ALCANCE GENERAL................................................................................................................................................. 4
+              16.  BASES DEL PROYECTO ............................................................................................................................................ 6
+              17.  FUENTE DE SUMINISTRO AGUA CRUDA ................................................................................................................. 6
+              18.  REQUERIMIENTOS Y CALIDAD DE AGUA DEL PROYECTO ..................................................................................... 10
+              19.  DIAGRAMA DE FLUJO ........................................................................................................................................... 11
+              20.  SUMNISTROS PRINCIPALES .................................................................................................................................. 11
+              21.  ACLARACIONES TECNICAS .................................................................................................................................... 16
+              22.  MANO DE OBRA Y EQUIPOS PARA MONTAJE ...................................................................................................... 17
+              23.  MONTAJE, PRUEBAS Y ARRANQUE ...................................................................................................................... 18
+              24.  INTERVENTORÍA ................................................................................................................................................... 18
+              25.  ACEPTACION DE LOS TRABAJOS ........................................................................................................................... 18
+              26.  SEGURIDAD INDUSTRIAL SALUD OCUPACIONAL Y MEDIO AMBIENTE ................................................................ 18
+              27.  PROTOCOLO DE BIOSEGURIDAD EMPRESAS CONTRATISTAS.............................................................................. 19
+              28.  ENTREGABLES DE LA OFERTA ............................................................................................................................... 20
+              29.  ENTRAGABLES PROVEEDOR SELECCIONADO ....................................................................................................... 21
+              30.  COSTOS DE ELABORACIÓN DE LA OFERTA ........................................................................................................... 23
+              31.  PROCEDIMIENTO DE ASEGURAMIENTO DE CALIDAD DEL SUMINISTRO.............................................................. 23
+              32.  TIEMPO DE EJECUCION ........................................................................................................................................ 24
+              33.  DOCUMENTACION PARA EL CONTRATO (DEFINIR BRINSA) ................................................................................. 25
+              34.  GARANTIAS (DEFINIR ALCANCE POR EL BRINSA).................................................................................................. 25
+              35.  PRESENTACION DE LA OFERTA ............................................................................................................................. 25
+                   LICENCIAS DE IMPORTACION (DEFINIR BRINSA) ................................................................................................. 25
+                   EMBALAJE Y TRANSPORTE.................................................................................................................................... 25
+                   INSPECCION .......................................................................................................................................................... 26
+                   IMPUESTOS(a validar por el BRINSA) ................................................................................................................... 27
+                   ADJUDICACIÓN (a validar por el BRINSA)............................................................................................................. 27
+                   ACUERDO DE CONFIDENCIALIDAD DEL PROVEEDOR(a validar por el BRINSA).................................................... 27
+                   REUNION DE ACLARACION Y VISITA AL CAMPO (complementar los espacios xxxx por parte del BRINSA) ......... 27
+                   FECHA Y SITIO DE ENTREGA DE LA OFERTA (complementar los espacios xxxx por parte del BRINSA) ................ 28
+
+                          2
+PROYECTO:  P2509                            DISEÑO DE INGENIERIA  CODIGO:    P2509-PR-ESP-001
+                                INGENIERÍA CONCEPTUAL & BASICA-   REVISION:  UNO (1)
+                                                                  FECHA:     MARZO 27 DE 2026
+                                                PROYECTO PTARIT   ELABORO:    C. OTERO
+                                                                  REVISO:    H. ROSERO
+                         SUMINISTRO DE PLANTA DE TRATAMIENTO DE   APROBO:    R. MONTALVO
+                                 AGUAS RESIDUALES INDUSTRIALES
+
+           1. INTRODUCCIÓN
+
+Esta sección contempla las condiciones, requisitos y especificaciones técnicas para
+el diseño, fabricación, suministro, montaje, comisionamiento y puesta en marcha de
+la Planta de tratamiento de aguas residuales Industriales (PTARIT). Se incluyen así
+mismo, las condiciones bajo las cuales se deben garantizar los suministros
+ofrecidos.
+
+           2. DESCRIPCIÓN DEL PROYECTO
+
+El BRINSA se encuentra ubicado en el municipio de Cajicá, Departamento de
+Cundinamarca - Colombia, para el desarrollo de su proyecto PTARIT (Planta de
+tratamiento de aguas residuales industriales tratadas) de capacidad de 25 m3/dia,
+que recolectara los efluentes de la planta de PCH, del tanque subterráneo y tanque
+negro generados durante los procesos de producción y limpieza.
+
+El agua tratada de esta planta será reutilizada en el proceso de agua de
+enfriamiento de los equipos en planta, el cual será llevado al tanque TK-500 que
+almacenara el agua de make-up de la torre de enfriamiento del TG4.
+
+En el diagrama de flujo P2509-PR-PL-001 Rev 3, se presenta a nivel cualitativo la
+tubería, los flujos por cada servicio, los límites de batería, y las áreas de proceso de
+distribución de la planta, que se deben tener en cuenta para el diseño detallado.
+
+3. GENERALIDADES
+Aspectos aplicables y generalidades del proyecto:
+
+4. CONDICIONES AMBIENTALES
+
+            Ubicación:                      Municipio de Cajicá-Zipaquirá
+
+            altura sobre el nivel del mar:  2558 msnm
+
+            velocidad máxima del aire:      14 km/h
+
+            humedad relativa:               67 %
+
+            Temperatura Ambiente Promedio: 16°C
+
+            Clasificación Sísmica:          Intermedia ( Según norma NSR-10)
+
+                                             3
+PROYECTO:  P2509                     DISEÑO DE INGENIERIA  CODIGO:    P2509-PR-ESP-001
+                         INGENIERÍA CONCEPTUAL & BASICA-   REVISION:  UNO (1)
+                                                           FECHA:     MARZO 27 DE 2026
+                                         PROYECTO PTARIT   ELABORO:    C. OTERO
+                                                           REVISO:    H. ROSERO
+                  SUMINISTRO DE PLANTA DE TRATAMIENTO DE   APROBO:    R. MONTALVO
+                          AGUAS RESIDUALES INDUSTRIALES
+
+5. LUGAR DE ENTREGA DE LOS EQUIPOS
+
+           El lugar de entrega de los equipos será en la planta de BRINSA situada en el
+           kilómetro 6 de la vía que conecta Cajicá con Zipaquirá, Cundinamarca.
+
+6. OBJETO
+
+           Presentar para el proyecto PTARIT (BRINSA - CAJICA) su mejor oferta de una
+           Unidad paquete funcional con la mejor solución técnica y económica para tratar el
+           agua residual de la planta para cumplir con las siguientes normatividades:
+
+           1. Decreto 1076/2015 Decreto único Reglamentario del Sector Ambiente y
+               Desarrollo Sostenible.
+
+           2. Resolución 631/2015 Por la cual se establecen los parámetros y los valores
+               límites máximos permisibles en los vertimientos puntuales a cuerpos de
+               aguas superficiales y a los sistemas de alcantarillado público y se dictan otras
+               disposiciones. límites para sólidos en vertimientos a cuerpos de agua
+
+           3. Resolución 1256/2021 Por la cual se reglamenta el uso de las aguas
+               residuales y se adoptan otras disposiciones
+
+  7. ALCANCE GENERAL
+
+ El Proveedor seleccionado debe garantizar el suministro de agua a los diferentes
+ procesos del proyecto PTARIT. – BRINSA, en las condiciones de calidad establecidas
+ en el presente pliego, por lo cual su oferta incluye a todo costo: Diseño, fabricación,
+ suministro, montaje, comisionamiento y puesta en marcha de la planta de
+ tratamiento de aguas.
+
+ El contratista deberá suministrar, instalar, comisionar y poner en marcha un sistema
+     completo de declorinación química compuesto por: un tanque de tratamiento TD-001
+     con capacidad útil mínima de 1,5 m³ en material HDPE o FRP con tiempo de retención
+     de 15 minutos a caudal de 1 m³/día, agitador mecánico de 0,37 kW con velocidad
+     variable en acero inoxidable 316L, sistema de dosificación de bisulfito de sodio
+     mediante bomba de membrana con capacidad de 0,1 a 5 L/h controlada por lazo de
+     ORP, instrumentación compuesta por transmisores de ORP (-200 a +500 mV) y pH (0-
+     14) con salida 4-20 mA HART, switch de nivel, tablero de control con PLC y HMI táctil
+     para control automático del proceso, tubería y accesorios en PVC/CPVC, así como
+     suministro inicial de reactivo para tres meses de operación; el sistema deberá
+
+                                                                 4
+PROYECTO:  P2509                     DISEÑO DE INGENIERIA  CODIGO:    P2509-PR-ESP-001
+                         INGENIERÍA CONCEPTUAL & BASICA-   REVISION:  UNO (1)
+                                                           FECHA:     MARZO 27 DE 2026
+                                         PROYECTO PTARIT   ELABORO:    C. OTERO
+                                                           REVISO:    H. ROSERO
+                  SUMINISTRO DE PLANTA DE TRATAMIENTO DE   APROBO:    R. MONTALVO
+                          AGUAS RESIDUALES INDUSTRIALES
+
+           garantizar la reducción del cloro libre desde 100 mg/L hasta valores inferiores a 0,1
+           mg/L (ORP < +50 mV) protegiendo las membranas del reactor MBR, cumpliendo con
+           las pruebas de estanqueidad, funcionamiento y desempeño de 8 horas continuas, e
+           incluyendo manuales de operación en español, certificados de calidad, capacitación al
+           personal y lista de repuestos críticos, esto es para la corriente que proviene del foso de
+           la planta de hipoclorito.
+
+ El diseño de ingeniería debe cubrir todas las especialidades (proceso, civil, eléctrica,
+     instrumentación, control, mecánica, estructural, tuberías, modelo 3D) a nivel de
+     detalle necesarias para dar un total cumplimento a lo solicitado en este pliego. Todos
+     los documentos de ingeniería son parte de los entregables y deben ser aprobados por
+     el BRINSA antes de iniciar compra de equipos y/o construcción.
+
+ Fabricación y suministro a todo costo, incluye todos los materiales, tanques,
+     recipientes, equipos estáticos y dinámicos, tuberías, válvulas, accesorios, soportes,
+     equipos eléctricos, electrónicos y de control que componen el sistema de Tratamiento
+     De Agua Residual Industrial, para garantizar una total funcionalidad.
+
+ Montaje a todo costo de la planta de tratamiento de Agua Residual Industrial; equipos
+     e Interconexión con tuberías, accesorios, válvulas automáticas, válvulas de control,
+     instrumentos de medición y control, todos los equipos estáticos y/o rotativos
+     necesarios.
+
+ Suministro e instalación del sistema eléctrico asociado a la planta, a saber: Sistema de
+     puesta a tierra, Sistema de potencia y control: Tablero de Distribución, Tablero CCM
+     (480V), acometidas eléctricas de potencia y control.
+
+ Comisionamiento y Puesta en Marcha a todo costo del sistema de Tratamiento de Agua
+     Residual Industrial para el proyecto. Una vez terminado el comisionamiento, la puesta
+     en marcha se hará con los operarios de la planta PTARIT. Bajo la dirección del personal
+     técnico del Proveedor de la tecnología, en el primer mes se requiere una asistencia
+     técnica de 24 horas/día para hacer la sintonización del control del proceso y el ajuste
+     de las condiciones de operación. Una vez cumplido el tiempo de 30 días de operación
+     continua se evaluara si se requiere tiempo adicional de asistencia técnica en el proceso
+     de sintonización y optimización de la planta.
+
+ Entrenamiento al personal de planta, el Proveedor deberá pasar una propuesta de
+     capacitación de quienes quedaran a cargo de la operación y mantenimiento de la
+     planta. La propuesta debe cubrir el tiempo mínimo de 15 días y el alcance macro del
+     entrenamiento.
+
+
+
+                  5
+PROYECTO:  P2509                     DISEÑO DE INGENIERIA  CODIGO:    P2509-PR-ESP-001
+                         INGENIERÍA CONCEPTUAL & BASICA-   REVISION:  UNO (1)
+                                                           FECHA:     MARZO 27 DE 2026
+                                         PROYECTO PTARIT   ELABORO:    C. OTERO
+                                                           REVISO:    H. ROSERO
+                  SUMINISTRO DE PLANTA DE TRATAMIENTO DE   APROBO:    R. MONTALVO
+                          AGUAS RESIDUALES INDUSTRIALES
+
+Las obras de construcción civil están a cargo del BRINSA, el Proveedor deberá
+entregar la ingeniería de esta especialidad para que sea ejecutada según su
+tecnología propuesta.
+
+Se recomienda para beneficio del proyecto específicamente en tiempo y costos que
+las unidades principales propuestas sean CONTENERIZADAS y así evitar obras civiles
+complejas.
+
+8. BASES DEL PROYECTO
+
+La información técnica disponible para la oferta y dimensionamiento de los equipos
+requeridos se relaciona a continuación:
+
+ Flujo de Diseño: 25 m³/día de efluentes.
+ Caracterización: según Tabla 1- Caracterización de fluentes de Entrada PTARIT
+ Fuente: Enjuagues y lavados de tuberías, equipos y recipientes durante el
+
+    proceso de CIP para la planta de cuidado del hogar (PCH). Y efluentes del
+    Tanque Negro y Subterráneo.
+
+9. FUENTE DE SUMINISTRO DE EFLUENTES
+
+Los efluentes de la PTARIT son obtenidos de los siguientes áreas de la planta:
+
+           1. Planta de PCH
+           2. Tanque Subterráneo
+           3. Tanque Negro
+
+Del proceso de preparación de la planta de cuidado del hogar PCH, los efluentes
+serán generados por las siguientes sub-áreas de producción para productos de
+limpieza son:
+
+            Detergentes           Batch
+            Lavalozas             Especialidades
+
+            Quitamanchas          Prezmezcla limpiadores
+            Blanqueador Gel       Premezcla Quitamanchas
+
+            Limpiadores
+
+El agua a tratar proviene principalmente del lavado de los equipos y líneas de la
+
+planta de producción.
+
+El proponente previamente a la presentación de su oferta técnica y económica,
+deberá presentar y coordinar con el BRINSA un programa de mediciones según su
+
+                                                               6
+PROYECTO:            P2509                                   DISEÑO DE INGENIERIA   CODIGO:           P2509-PR-ESP-001
+                                                 INGENIERÍA CONCEPTUAL & BASICA-    REVISION:         UNO (1)
+                                                                                    FECHA:            MARZO 27 DE 2026
+                                                                 PROYECTO PTARIT    ELABORO:           C. OTERO
+                                                                                    REVISO:           H. ROSERO
+                                          SUMINISTRO DE PLANTA DE TRATAMIENTO DE    APROBO:           R. MONTALVO
+                                                  AGUAS RESIDUALES INDUSTRIALES
+
+idoneidad, para realizar bajo su propio costo la caracterización fisicoquímica de los
+efluentes en las condiciones de operación normal y operación en liquidaciones de la
+planta. A continuación se presenta la caracterización básica de los efluentes como
+valores de referencia en sus parámetros principales:
+
+                               Tabla 1. Caracterización de Efluentes de Entrada PTARIT
+
+           Punto de            Variable   V alore s  25/08/2025 26/08/2025 27/08/2025 29/08/2025 30/08/2025 PROMEDIO   Parametro    Parametro
+           Muestreo                                                                                                            de           de
+
+                                                                                                                      Referencia /  Resolución
+                                                                                                                           Cliente     0631 de
+                                                                                                                                          2015
+
+                           pH             Mínimo      10,3    8,2     8,06     7,5        7     8,21                  8             9
+                                          Promedio   10,54   8,32     8,23     7,7       7,2    8,40
+           Acopio PCH3     Conductividad  Máximo     10,87   8,41     9,35     7,9       7,4    8,79                  1,5
+                           (µS/cm)                                                                                    0,5
+                                          Mínimo     5400   6100      6500   6300      7200    6300
+                           Cloro (mg/L)                                                                                 8           0,5
+                                          Promedio   5440   6138      6551   6984      7240   6470,8                  1,5             9
+                           pH             Máximo     5480   6180      6580   7520      7280    6608                   0,5
+                                          Mínimo                                                   5                                0,5
+                  Aguas    Conductividad  Promedio       5      5        5      5         5        5                    8             9
+           Subte rrane as  (µS/cm)        Máximo         5      5        5      5         5        5                  1,5
+                                          Mínimo         5      5        5      5         5      8,2                  0,5           0,5
+                           Cloro (mg/L)   Promedio    9,55   7,04    10,26   7,02      7,01      8,5
+                                          Máximo      9,76   7,29     10,6   7,33      7,35      8,9
+                           pH             Mínimo        10   7,82    10,97   7,82      7,85
+                                          Promedio   4900   4900      5200   4890      4910   4960,0
+           Tanque Negro    Conductividad  Máximo     5040   5040   5683,33   5040   5058,89   5172,4
+                           (µS/cm)        Mínimo     5150   5150      6010   5180      5190   5336,0
+                                          Promedio     3,1    3,1       3,2    3,1       1,5
+                           Cloro (mg/L)   Máximo      4,21   4,21     4,12     4,2     1,94      2,8
+                                          Mínimo       5,1    5,1     >5,0      5        2,5     3,7
+                                          Promedio   11,45   11,7     8,15     8,9     9,05      4,4
+                                          Máximo     11,67  11,78       8,6  9,02      9,13      9,9
+                                          Mínimo     11,72  11,88     8,93     9,1     9,22     10,0
+                                          Promedio      40     40         0      0         0    10,2
+                                          Máximo     44,78  42,33         0      0         0    16,0
+                                          Mínimo        50     45         0      0         0    17,4
+                                          Promedio    2,52   2,67     2,41     2,5     2,72     19,0
+                                          Máximo      2,63   2,77     2,51     2,6     2,82      2,6
+                                                      2,74    2,8       2,6    2,7       2,9     2,7
+                                                                                                 2,7
+
+                                                                   7
+PROYECTO:  P2509                     DISEÑO DE INGENIERIA                                         CODIGO:             P2509-PR-ESP-001
+                         INGENIERÍA CONCEPTUAL & BASICA-                                          REVISION:           UNO (1)
+                                                                                                  FECHA:              MARZO 27 DE 2026
+                                         PROYECTO PTARIT                                          ELABORO:             C. OTERO
+                                                                                                  REVISO:             H. ROSERO
+                  SUMINISTRO DE PLANTA DE TRATAMIENTO DE                                          APROBO:             R. MONTALVO
+                          AGUAS RESIDUALES INDUSTRIALES
+
+Area             Parámetro               Unidad      Día 1       Día 2       Día 3       Día 4       Día 5    PROMEDIO  Parametro  Parametro
+    ACOPIO PCH3                                   (25/08/25)  (26/08/25)  (27/08/25)  (29/08/25)  (30/08/25)              Norma         de
+                 Aceites y Grasas          mg/L                                                                           Cliente
+                 Aluminio                  mg/L        5           5           5           5           5                           Resolución
+                 Arsénico                  mg/L      1,02        0,93        1,21        1,32        1,15        5      1800        0631 de
+                 Bario                     mg/L      0,01        0,01        0,01        0,01        0,01      1,126     N/A          2015
+                 Boro                      mg/L      0,08        0,07        0,09         0,1        0,09      0,01      N/A            30
+                 Cadmio                    mg/L      0,65        0,61        0,72        0,78         0,7      0,086     N/A           N/A
+                 Cianuro Total             mg/L      0,005       0,005       0,005       0,005       0,005     0,692     N/A           N/A
+                 Cobre                     mg/L      0,02        0,02        0,02        0,02        0,02      0,005     N/A           N/A
+                 Coliformes Fecales   NMP/100mL      0,15        0,12        0,18        0,21        0,17      0,02      N/A           N/A
+                 Coliformes Totales   NMP/100mL    >16000      >16000      >16000      >16000      >16000      0,166     N/A           N/A
+                 Color Real                U.C     >16000      >16000      >16000      >16000      >16000     >16000     N/A           N/A
+                 Cromo Hexavalente         mg/L       150         140         160         170         155     >16000     N/A           N/A
+                 Cromo Total               mg/L      0,02        0,02        0,02        0,02        0,02       155      N/A           N/A
+                 DBO5                      mg/L      0,05        0,04        0,06        0,07        0,06      0,02      N/A           N/A
+                 DQO                       mg/L       120         110         135         145         130      0,056     N/A           N/A
+                 Dureza Total         mg/L CaCO3      250         230         280         300         270       128     7500           N/A
+                 Fenoles Totales           mg/L       450         420         480         510         470       266     18700          N/A
+                 Fósforo Total             mg/L      0,01        0,01        0,01        0,01        0,01       466      N/A           600
+                 Hierro Total              mg/L       5,2         4,8         5,9         6,3         5,7       0,01     3,75         1500
+                 Manganeso                 mg/L       2,5         2,2         2,9         3,2         2,8      5,58      N/A           N/A
+                 Mercurio Total            mg/L      0,18        0,16        0,21        0,23         0,2      2,72      N/A
+                 Níquel                    mg/L      0,001       0,001       0,001       0,001       0,001     0,196     N/A           N/A
+                 Nitrógeno Amoniacal       mg/L      0,08        0,07        0,09         0,1        0,09      0,001     N/A           N/A
+                 Nitrógeno Total           mg/L      15,2        14,1        16,8        17,9        16,3      0,086     N/A           N/A
+                 Plata                     mg/L      25,1        23,2        27,6        29,4        26,8      16,06     N/A           N/A
+                 Plomo                     mg/L      0,01        0,01        0,01        0,01        0,01      26,42     N/A           N/A
+                 Selenio                   mg/L      0,01        0,01        0,01        0,01        0,01      0,01      N/A           N/A
+                 Sólidos Disueltos                   0,01        0,01        0,01        0,01        0,01      0,01      N/A           N/A
+                 Totales                                                                                       0,01      N/A           N/A
+                 Sólidos Suspendidos                                                                                                   N/A
+                 Totales                                                                                                               N/A
+                 Sólidos Totales
+                 Sulfatos             mg/L        3100        2900        3400        3600        3300        3260      N/A        N/A
+                 Sulfuros
+                 Surfactantes (SAAM)  mg/L        85          78          95          105         92          91        12500      400
+                 Turbiedad            mg/L
+                 Zinc                 mg/L        3185        2978        3495        3705        3392        3351      N/A        N/A
+                                      mg/L
+                                      mg/L        850         800         920         980         900         890       N/A        N/A
+                                      NTU
+                                      mg/L        0,2         0,2         0,2         0,2         0,2         0,2       N/A        N/A
+
+                                                  2,5         2,3         2,8         3           2,7         2,66      N/A        N/A
+
+                                                  45          42          50          55          48          48        N/A        N/A
+
+                                                  0,55        0,51        0,62        0,68        0,6         0,592     N/A        N/A
+
+                                                                    8
+PROYECTO:  P2509                                         DISEÑO DE INGENIERIA                                   CODIGO:     P2509-PR-ESP-001
+                                             INGENIERÍA CONCEPTUAL & BASICA-                                    REVISION:   UNO (1)
+                                                                                                                FECHA:      MARZO 27 DE 2026
+                                                             PROYECTO PTARIT                                    ELABORO:     C. OTERO
+                                                                                                                REVISO:     H. ROSERO
+                                      SUMINISTRO DE PLANTA DE TRATAMIENTO DE                                    APROBO:     R. MONTALVO
+                                              AGUAS RESIDUALES INDUSTRIALES
+
+Area                       Parámetro                    Unidad      Día 1       Día 2       Día 3       Día 4       Día 5   PROMEDIO  Parametro   Parametro
+                                                                (25/08/25)  (26/08/25)  (27/08/25)  (29/08/25)  (30/08/25)               Norma           de
+                                                    mg/L CaCO₃                                                                           Cliente
+                                                    mg/L CaCO₃          3           3           3           3           3                         Resolución
+                           Acidez Total                               342         345         340         348         343      3      N/A           0631 de
+                           Alcalinidad Total              mg/L       1,02        0,93        1,21        1,32        1,15   343,6     N/A              2015
+                           Aluminio Total                 mg/L       0,01        0,01        0,01        0,01        0,01   1,126     N/A               N/A
+                           Arsénico Total                 mg/L       0,08        0,07        0,09         0,1        0,09   0,01      N/A               N/A
+                           Bario Total                    mg/L       0,65        0,61        0,72        0,78         0,7   0,086     N/A               N/A
+                           Boro                           mg/L      0,005       0,005       0,005       0,005       0,005   0,692     N/A               N/A
+                           Cadmio Total                   mg/L        120         118         122         125         121   0,005     N/A               N/A
+                           Calcio Total                                                                                     121,2     N/A               N/A
+                           Carbono Orgánico               mg/L         85          82          88          92          87                               N/A
+             CAJA AGUA     Total                          mg/L       0,02        0,02        0,02        0,02        0,02     86,8    N/A               N/A
+           SUBTERRANEA     Cianuro Total                  mg/L      1500        1480        1520        1550        1510      0,02    N/A
+                           Cloruros                       mg/L       0,15        0,12        0,18        0,21        0,17     1512                      N/A
+                           Cobre Total              NMP/100mL     >16000      >16000      >16000      >16000      >16000     0,166    N/A               N/A
+                           Coliformes Fecales       NMP/100mL     >16000      >16000      >16000      >16000      >16000    >16000    N/A               500
+                           Coliformes Totales              U.C        150         140         160         170         155   >16000    N/A               N/A
+                           Color Real                     mg/L       0,02        0,02        0,02        0,02        0,02      155    N/A               N/A
+                           Cromo Hexavalente              mg/L       0,05        0,04        0,06        0,07        0,06     0,02    N/A               N/A
+                           Cromo Total                    mg/L       120         110         135         145         130     0,056    N/A               N/A
+                           DBO₅                           mg/L       250         230         280         300         270       128                      N/A
+                           DQO                      mg/L CaCO₃        450         420         480         510         470      266    N/A               N/A
+                           Dureza Total                   mg/L       0,01        0,01        0,01        0,01        0,01      466    N/A               600
+                           Fenoles Totales                mg/L        5,2         4,8         5,9         6,3         5,7     0,01    N/A              1500
+                           Fósforo Total                  mg/L                                                                5,58                      N/A
+                           Grasas y Aceites               mg/L         5           5           5           5           5              N/A               N/A
+                           Hierro Total                   mg/L        2,5         2,2         2,9         3,2         2,8        5    N/A               N/A
+                           Magnesio Total                 mg/L         35          33          38          41          37     2,72    N/A                30
+                           Manganeso Total                mg/L       0,18        0,16        0,21        0,23         0,2     36,8    N/A               N/A
+                           Mercurio Total                 mg/L      0,001       0,001       0,001       0,001       0,001    0,196    N/A               N/A
+                           Níquel Total                   mg/L       0,08        0,07        0,09         0,1        0,09    0,001    N/A               N/A
+                           Nitrógeno Amoniacal            mg/L       15,2        14,1        16,8        17,9        16,3    0,086    N/A               N/A
+                           Nitrógeno Total                mg/L       25,1        23,2        27,6        29,4        26,8    16,06    N/A               N/A
+                           Plata Total                    mg/L       0,01        0,01        0,01        0,01        0,01    26,42    N/A               N/A
+                           Plomo Total                    mg/L       0,01        0,01        0,01        0,01        0,01     0,01    N/A               N/A
+                           Selenio Total                             0,01        0,01        0,01        0,01        0,01     0,01                      N/A
+                           Sólidos Disueltos              mg/L                                                                0,01                      N/A
+                           Totales                                  3100        2900        3400        3600        3300                                N/A
+                           Sólidos Suspendidos            mg/L                                                              3260      N/A
+                           Totales                        mg/L        85          78          95         105          92                                N/A
+                           Sólidos Totales                mg/L      3185        2978        3495        3705        3392      91      N/A
+                           Sulfatos                       mg/L        850         800         920         980         900   3351      N/A               400
+                           Sulfuros                       mg/L                                                               890      N/A               N/A
+                           Surfactantes (SAAM)             NTU        0,2         0,2         0,2         0,2         0,2             N/A               N/A
+                           Turbiedad                      mg/L        2,5         2,3         2,8           3         2,7     0,2     N/A               N/A
+                           Zinc Total                                  45          42          50          55          48   2,66      N/A               N/A
+                                                                     0,55        0,51        0,62                     0,6                               N/A
+                                                                                                         0,68                 48                        N/A
+                                                                                                                            0,592
+
+Area                       Parámetro                Unidad         Día 1       Día 2       Día 3       Día 4       Día 5    PROMEDIO  Parametro   Parametro
+                                                                (25/08/25)  (26/08/25)  (27/08/25)  (29/08/25)  (30/08/25)              Norma         de
+                                                                                                                                        Cliente
+                                                                  11,57       11,63       11,55       11,57       11,21                           Resolución
+                           pH (Promedio in situ)    Unidad         3590        4500        3440        3590        3500     11,506    N/A          0631 de
+                           Conductividad (In situ)  μS/cm                                                                                            2015
+                           Temperatura                                                                                      3724      N/A             N/A
+                           (Promedio in situ)         °C
+                           Sólidos Sedimentables                                                                                                      N/A
+                           (Promedio in situ)        mL/L
+                           Caudal (Promedio in                  18,63       17,04       18,34       19          16,77       17,956    N/A         N/A
+                           situ)                      L/s
+                           Cloro Residual            mg/L       0,81        0,81        0,73        0,79        0,91        0,81                  2
+                           Grasas y Aceites          mg/L
+                           Cloruros                  mg/L       0,1         0,1         0,1         0,1         0,1         0,1       N/A         N/A
+                           DQO                       mg/L
+                           DBO                       mg/L       0,07        0,07        0,11        0,08        0,08        0,082     N/A         N/A
+                           Sólidos Suspendidos
+                           Totales (SST)             mg/L       18,9        24          22,1        19,8        24          21,76                 30
+                           Fósforo Total             mg/L
+           TANQUE NEGRO 5  Nitrógeno Total           mg/L       2240        2600        2190        2240        2290        2312                  500
+                           Carbono Orgánico
+                           Total (COT)               mg/L       240         320         280         270         270         276                   1500
+                           Sodio total               mg/L
+                           Calcio total              mg/L       100         130         120         110         120         116                   600
+                           Magnesio total            mg/L
+                                                                60          60          60          60          60          60                    400
+
+                                                                693         551         733         551         591         623,8     N/A         N/A
+
+                                                                6,36        5,61        6,7         5,61        6,36        6,128     N/A         N/A
+
+                                                                71,4        84,9        77,8        77,8        77,8        77,94     N/A         N/A
+
+                                                                719         785         719         719         719         732,2     N/A         N/A
+
+                                                                129         129         132         129         126         129       N/A         N/A
+
+                                                                35,4        35,4        36,4        35,4        35,4        35,6      N/A         N/A
+
+                                                                            9
+PROYECTO:  P2509                     DISEÑO DE INGENIERIA  CODIGO:    P2509-PR-ESP-001
+                         INGENIERÍA CONCEPTUAL & BASICA-   REVISION:  UNO (1)
+                                                           FECHA:     MARZO 27 DE 2026
+                                         PROYECTO PTARIT   ELABORO:    C. OTERO
+                                                           REVISO:    H. ROSERO
+                  SUMINISTRO DE PLANTA DE TRATAMIENTO DE   APROBO:    R. MONTALVO
+                          AGUAS RESIDUALES INDUSTRIALES
+
+La empresa ofertante deberá tener en cuenta los análisis de las aguas
+suministrados para desarrollar la propuesta de la Planta de Tratamiento de Agua
+Residual, ya que de acuerdo a los procesos de preparación de los productos
+terminados, la programación de la planta y los días pico se presentan variaciones
+importantes en el agua a tratar.
+
+10. REQUERIMIENTOS Y CALIDAD DE AGUA DEL PROYECTO
+SECTOR: ACTIVIDADES DE ELABORACIÓN DE PRODUCTOS LIMPIEZA Y CUIDADO
+DEL HOGAR. Los Parámetros fisicoquímicos a monitorear y sus valores límites
+máximos permisibles en los vertimientos puntuales de Aguas Residuales no
+Domésticas — ARnD a cuerpos de aguas superficiales de actividades asociadas con
+elaboración de productos limpieza y cuidado del hogar. Los parámetros
+fisicoquímicos que se deberán monitorear y sus valores límites máximos serán los
+siguientes:
+
+            Tabla 2. Caracterización Efluentes Requeridos para la Salida PTARIT
+
+                  10
+PROYECTO:  P2509                     DISEÑO DE INGENIERIA        CODIGO:    P2509-PR-ESP-001
+                         INGENIERÍA CONCEPTUAL & BASICA-         REVISION:  UNO (1)
+                                                                 FECHA:     MARZO 27 DE 2026
+                                         PROYECTO PTARIT         ELABORO:    C. OTERO
+                                                                 REVISO:    H. ROSERO
+                  SUMINISTRO DE PLANTA DE TRATAMIENTO DE         APROBO:    R. MONTALVO
+                          AGUAS RESIDUALES INDUSTRIALES
+
+El producto de la PTARIT será reutilizado en los procesos internos para refrigeración
+de equipos, por lo cual debe garantizar que el efluente cumpla con los parámetros
+establecidos en la licencia ambiental y parámetros anteriores.
+
+El diseño de la planta de aguas residuales debe contemplar para las garantías unas
+desviaciones de hasta un 10% por encima del caudal y un 20% por encima de los
+parámetros de contaminación por materia orgánica del efluente de entrada.
+
+En el diseño de la planta debe incluir la definición del Plan de Gestión de Riesgo
+para el manejo de Vertimientos en situaciones que limiten o impidan el tratamiento
+del vertimiento. El plan debe incluir:
+
+           a. Análisis de riesgos.
+           b. Medidas de prevención y mitigación.
+           c. Protocolos de emergencia y contingencia.
+           d. Programa de rehabilitación y recuperación del sistema de tratamiento
+
+               propuesto.
+
+11. DIAGRAMA DE FLUJO
+
+En el diagrama de flujo P2509-PR-PL-001 Rev. 3 se presenta los límites de batería
+para definir el alcance de suministro de la tecnología del Proveedor.
+
+12. SUMNISTROS PRINCIPALES
+                                                             11
+PROYECTO:  P2509                     DISEÑO DE INGENIERIA  CODIGO:    P2509-PR-ESP-001
+                         INGENIERÍA CONCEPTUAL & BASICA-   REVISION:  UNO (1)
+                                                           FECHA:     MARZO 27 DE 2026
+                                         PROYECTO PTARIT   ELABORO:    C. OTERO
+                                                           REVISO:    H. ROSERO
+                  SUMINISTRO DE PLANTA DE TRATAMIENTO DE   APROBO:    R. MONTALVO
+                          AGUAS RESIDUALES INDUSTRIALES
+
+El diseño especifico y cantidades de equipos serán por cuenta del Ofertante, a
+continuación, presentamos los sistemas y equipos principales a tenerse en cuenta
+en el suministro:
+
+           12.1. EQUIPOS
+
+A. PRE-TRATAMIENTO
+    a. Trampa de Grasas
+    b. Sistema de bombeo
+    c. Sistema de Cribado
+    d. Etapa de homogenización
+              Tanques de homogenización (Capacidad de @25 m³).
+              Sistema de Bombeo
+              Sistemas de dosificación de químicos (tanques, agitadores y bombas)
+    e. Sistema de Aireación
+    f. Sistema de Pre-tratamiento (declorinacion) de cloro Residual para la fuente 2
+        a la salida del tanque negro ante de llegar al tanque TK-001 de recibo.
+
+B. TRATAMIENTO FISICOQUIMICO
+    a. Sistema DAF
+    b. Sistemas de dosificación de químicos (tanques, agitadores y bombas)
+    c. Sistema de medición químico en línea para el control automático DAF.
+    d. Sistema de Bombeo
+    e. Filtro rotativo o criba estática.
+
+C. TRATAMIENTO BIOLÓGICO
+    a. Sistema de tratamiento biológico aerobio tipo MBR
+    b. Sistemas de dosificación de químicos y nutrientes (tanques, agitadores y
+        bombas)
+    c. Sistema de Aireación.
+    d. Sistema de Bombeo
+    e. Tanque de desinfección
+
+D. TRATAMIENTO LODOS
+    a. Tanque digestor de lodos
+    b. Sistema de deshidratación de lodos.
+    c. Sistemas de dosificación de químicos (tanques, agitadores y bombas)
+    d. Sistema de Bombeo
+    e. Tanque de agua recuperada.
+
+                          12
+PROYECTO:  P2509                     DISEÑO DE INGENIERIA  CODIGO:    P2509-PR-ESP-001
+                         INGENIERÍA CONCEPTUAL & BASICA-   REVISION:  UNO (1)
+                                                           FECHA:     MARZO 27 DE 2026
+                                         PROYECTO PTARIT   ELABORO:    C. OTERO
+                                                           REVISO:    H. ROSERO
+                  SUMINISTRO DE PLANTA DE TRATAMIENTO DE   APROBO:    R. MONTALVO
+                          AGUAS RESIDUALES INDUSTRIALES
+
+E. TUBERÍAS
+
+Todas las tuberías válvulas y accesorios requeridos para la interconexión entre los
+equipos cumpliendo las especificación de tuberías requeridas para cada una de las
+sustancias o fluidos de transporte.
+
+F. ELÉCTRICO
+
+Gabinetes de control y poder para entregar acometida a cero metros.
+
+G. INSTRUMENTACIÓN Y CONTROL
+
+Los requerimientos mínimos de instrumentación son:
+
+           a. Medidor de flujo entrada a la PTARIT.
+           b. Medidor de flujo Salida PTARIT.
+           c. Medidores de nivel tanques.
+           d. Instrumentación local, Manómetro, termómetro en sistema de bombeo
+
+               principalmente.
+           e. Válvulas automáticas donde aplique según diseño el detallado de cada verdor
+
+               para optimización de la operación.
+           f. Medición en línea entrada y salida del DAF parámetros de ph, turbiedad
+           g. Sistema de medición, dosificación y control de cloro en el efluente de salida.
+           h. El Proveedor deberá tener en su PLC interno de control una reserva para
+
+               señales AI (1) para recibir la señal del medidor de flujo hacia el TK-500. De
+               igual manera el PLC deberá tener un puerto de comunicación con Modbus
+               TCP/IP para poder conectarse al sistema de control de la planta.
+
+Estas etapas estimadas son de carácter informativo y será responsabilidad del
+Proveedor el diseño específico del sistema de acuerdo a la tecnología ofertada.
+
+En la propuesta debe incluirse:
+
+           a. Detalle de las exclusiones del suministro.
+           b. Listado y especificaciones de equipos, accesorios y auxiliares NO
+
+               SUMINISTRADOS; en este caso el proponente debe sugerir cantidad, material
+               de fabricación, marca, capacidades, dimensiones, potencia y demás
+               especificaciones que permitan su correcta fabricación o adquisición.
+
+                                 13
+PROYECTO:  P2509                     DISEÑO DE INGENIERIA  CODIGO:    P2509-PR-ESP-001
+                         INGENIERÍA CONCEPTUAL & BASICA-   REVISION:  UNO (1)
+                                                           FECHA:     MARZO 27 DE 2026
+                                         PROYECTO PTARIT   ELABORO:    C. OTERO
+                                                           REVISO:    H. ROSERO
+                  SUMINISTRO DE PLANTA DE TRATAMIENTO DE   APROBO:    R. MONTALVO
+                          AGUAS RESIDUALES INDUSTRIALES
+
+12.1.1. MARCAS HOMOLOGADAS Y/O RECOMENDACIONES
+
+ Bombas dosificadores para químicos: Marca Milton Roy. Con base metálica
+     para anclaje.
+
+ Bombas centrifugas: Norma ANSI Marca Goulds, Sulzer, Flowserve, impeler
+     en inoxidable. Acopladas a los motores con acople tipo Falk y con guarda de
+     seguridad.
+
+ Tanques: Diseñar, suministrar e instalar de acuerdo a estándar API 650,
+     deberá incluir los respectivos elementos de instrumentación y control, deberá
+     entregarse pintado con anticorrosivo y acabado de acuerdo a las normas del
+     SSPC (Comité de pintura de estructuras de acero) y ASTM D-4541.
+
+ Repuestos: El Proveedor deberá de acuerdo a su experiencia recomendar e
+     incluir en la oferta una lista con la cantidad de repuestos críticos necesarios
+     durante el arranque del equipo para garantizar la operación del sistema como
+     mínimo un año.
+
+12.2. REQUERIMIENTOS MECÁNICOS
+
+            La tubería de PVC que se utilice deberá ser de tipo industrial sch40 o sch 80
+               donde aplique.
+
+            Las tuberías y las partes metálicas en acero carbón deben ser pintadas
+               con pinturas epóxicas (especificar condiciones particular).
+
+            Las superficies inoxidables que no vayan pintadas, deberán ser
+               entregadas pasivadas.
+
+            Las tuberías deberán ser entregadas debidamente demarcadas indicando el
+               tipo de fluido y la dirección normal de flujo.
+
+            Documentación.
+            Lay out de equipos.
+            Plano de ubicación y dimensiones de pedestales y bases civiles para equipos
+
+               requeridos para montaje.
+            Planimétricos de tuberías y válvulas.
+            Isométricos de tuberías.
+            Típicos de montaje utilizados.
+            Manuales de operación y mantenimiento del equipo principal.
+            Manuales de operación y mantenimiento de equipos componentes.
+            Listado de cargas para diseño de bases civiles.
+            Listado de equipos, tuberías y válvulas suministrados.
+            Datasheets de componentes y válvulas suministrados.
+            Datasheets de equipos mecánicos instalados (propios y de terceros).
+
+                  14
+PROYECTO:  P2509                     DISEÑO DE INGENIERIA  CODIGO:    P2509-PR-ESP-001
+                         INGENIERÍA CONCEPTUAL & BASICA-   REVISION:  UNO (1)
+                                                           FECHA:     MARZO 27 DE 2026
+                                         PROYECTO PTARIT   ELABORO:    C. OTERO
+                                                           REVISO:    H. ROSERO
+                  SUMINISTRO DE PLANTA DE TRATAMIENTO DE   APROBO:    R. MONTALVO
+                          AGUAS RESIDUALES INDUSTRIALES
+
+12.3. REQUERIMEINTOS DE INSTRUMENTACIÓN Y CONTROL
+
+            Las válvulas e instrumentos deberán estar rotulados en campo de acuerdo
+               con lo indicado en los P&ID con placa metálica.
+
+            Las especificaciones y suministro de los equipos debe ser bajo las siguientes
+               normas:
+                ISA (Instrument Society of America)
+                IEC (International Electro Thechnical Comission)
+                NEMA (National Electrical Manufactures Association)
+                IEEE ( National Electrical and Electronic Engineers)
+                NFPA (Nacional Fire Protection Association)
+
+            Documento de narrativa de control
+            Se consideran como parte de la especificación
+            Manual operativo de los equipos suministrados
+            Listado de elementos y componentes (serial y/o número de parte
+
+               del fabricante) del sistema de control
+            Listado de cables de control
+            Listado de instrumentos y válvulas de control
+            Cuadro de Interlocks y permisivos
+            Data sheets de instrumentos
+            Data sheets de equipos de control
+            Arquitectura del sistema de control
+            Planimétricos de ubicación de tableros de control, instrumentos y equipos de
+
+               control.
+            Plano de típicos de montaje
+            Diagramas de control.
+            Planos de conexionado de tableros de control.
+            Certificados de normativas y certificados de licencia (si los tiene).
+            Certificados de calibración de instrumentos y válvulas de control
+
+               (los suministrados por el fabricante del equipo al momento de la compra).
+
+12.4. REQUERIMIENTOS ELÉCTRICOS
+
+           El Proveedor debe entregar la siguiente documentación en el desarrollo de la
+           ingeniería
+
+            Todos los equipos deberán ser suministrados para conexión a 480 VAC, 60
+               Hz
+
+            La tensión de control deberá ser a 24 VDC y deberá ser suministrada
+               directamente desde los tableros entregados por el Proveedor
+
+                  15
+PROYECTO:  P2509                     DISEÑO DE INGENIERIA  CODIGO:    P2509-PR-ESP-001
+                         INGENIERÍA CONCEPTUAL & BASICA-   REVISION:  UNO (1)
+                                                           FECHA:     MARZO 27 DE 2026
+                                         PROYECTO PTARIT   ELABORO:    C. OTERO
+                                                           REVISO:    H. ROSERO
+                  SUMINISTRO DE PLANTA DE TRATAMIENTO DE   APROBO:    R. MONTALVO
+                          AGUAS RESIDUALES INDUSTRIALES
+
+            Los motores y los tableros eléctricos serán montados a intemperie y deben
+               tener la especificación técnica NEMA que garantice su operatividad. Estos
+               tableros deberán tener una cubierta simple de protección contra lluvias.
+
+            Los tableros eléctricos deben ser plásticos
+            Certificado RETIE de tableros
+            Unifilares de la instalación
+            Planimétricos de ubicación de tableros de fuerza y control
+            Planimétricos de ruteo de bandejas y/o tuberías
+            Planos de distribución interna de tableros
+            Planos de conexionado de tableros.
+            Conexiones a Sistema de Puesta a Tierra Existente.
+            Listado de motores
+            Listado de cargas eléctricas
+            Listado de cables
+
+Motores eléctricos: norma heavy duty TEFC, eficiencia IE4, encerramiento TEFC
+(IP56) a 480 V - trifásico, 60 Hz, factor de servicio 1.15, aislamiento clase F para
+480V, rodamientos de bolas en ambos extremos, con sellos en el eje, autoventilado,
+marcas US Motor, Siemens o WEG, pintura de acabado azul RAL 5009.
+
+Los motores deben quedar programados para tener un arranque local (start / stop
+local) y remoto (desde la panel view).
+
+12.5. TRATAMIENTO DE SUBPRODUCTOS Y FLUIDOS COMPLEMENTARIOS
+
+El Proveedor debe garantizar el suministro de todos los equipos para realizar el
+tratamiento, deshidratación y almacenamiento de los lodos generados en la planta
+por un tiempo no menor a 10 horas.
+
+13. ACLARACIONES TÉCNICAS
+
+a) El área disponible para distribución de los equipos de la Planta de tratamiento
+    de aguas es de 90.423m2, (Ancho =5.10 , Largo 17.73 m)
+
+b) Se destaca que dentro del alcance debe incluirse los siguientes diseños y
+    construcciones específicas:
+          Encerramiento para planta de tratamiento de agua
+          Zona de descarga de insumos de químicos
+          Zona de almacenamiento e insumos químicos
+          Área de laboratorio en el cual se debe contemplar espacio para el
+              laboratorio de Aguas.
+
+                           16
+PROYECTO:  P2509                     DISEÑO DE INGENIERIA  CODIGO:    P2509-PR-ESP-001
+                         INGENIERÍA CONCEPTUAL & BASICA-   REVISION:  UNO (1)
+                                                           FECHA:     MARZO 27 DE 2026
+                                         PROYECTO PTARIT   ELABORO:    C. OTERO
+                                                           REVISO:    H. ROSERO
+                  SUMINISTRO DE PLANTA DE TRATAMIENTO DE   APROBO:    R. MONTALVO
+                          AGUAS RESIDUALES INDUSTRIALES
+
+c) Todas las operaciones de cada una de las etapas diseñas deberán ser
+    automáticas
+
+d) Todas las etapas de bombeo deberán tener sistema stand by
+e) El Proveedor debe suministrar medidores de flujo para cada una de los
+
+    productos principales y secundarios
+f) El Proveedor seleccionado debe definir el caudal y la presión que requiere en el
+
+    suministro del agua cruda a la planta de tratamiento de aguas residuales
+    industriales.
+g) El Proveedor deberá cuantificar todos los productos químicos que sean
+    necesarios para las pruebas y el arranque (mínimo tres semanas).
+h) El Proveedor debe listar todos los repuestos críticos requeridos para garantizar
+    una operación continua por un tiempo de un (1) año.
+i) El Proveedor debe suministrar los equipos necesarios para el tratamiento de los
+    lodos podrá disponer de manera adecuada como desecho sólido.
+j) La acometida eléctrica se entregará a cero metros (0 m) en el tablero del
+    Proveedor.
+k) El Proveedor una vez haya terminado su ingeniería de detalle debe hacer
+    entrega a BRINSA para su aprobación y/o comentarios.
+
+La fabricación e instalación de la planta se deben realizar de conformidad con los
+procedimientos y normas internacionales vigentes, como se detalla a continuación:
+
+            ANSI: tuberías y accesorios, bombas centrifugas y de alta presión
+            AISC. (1986). Manual of Steel Construction. American Institute of Steel
+
+               Construction. Chicago. USA.
+            American Welding Society (AWS) Standards AWS D1.1
+            ASTM: American Society of Mechanical Engineers.
+            IEC/NEC: Reglamentos Técnicos de Instalaciones Eléctricas.
+            ISA/IEEE/SAMA: Instrumentación y control
+
+14. MANO DE OBRA Y EQUIPOS PARA MONTAJE
+
+El Proveedor deberá suministrar la mano de obra requerida para el alcance
+solicitado, esta mano de obra deberá contar con los perfiles, experiencia y
+calificaciones adecuados para cada oficio.
+
+Todos los materiales consumibles y fungibles que se requieran para llevar a cabo las
+actividades de esta obra, serán suministrados por el Proveedor. Las cantidades
+requeridas deberán ser calculadas por el Proveedor según el desarrollo de su
+ingeniería.
+
+                  17
+PROYECTO:  P2509                     DISEÑO DE INGENIERIA  CODIGO:    P2509-PR-ESP-001
+                         INGENIERÍA CONCEPTUAL & BASICA-   REVISION:  UNO (1)
+                                                           FECHA:     MARZO 27 DE 2026
+                                         PROYECTO PTARIT   ELABORO:    C. OTERO
+                                                           REVISO:    H. ROSERO
+                  SUMINISTRO DE PLANTA DE TRATAMIENTO DE   APROBO:    R. MONTALVO
+                          AGUAS RESIDUALES INDUSTRIALES
+
+15. MONTAJE, PRUEBAS Y ARRANQUE
+
+El PROVEEDOR incluirá en su propuesta, los servicios de montaje y la ejecución del
+precomissioning, comissioning y start-up de la planta de tratamiento de aguas
+residuales industriales, en cada una de las disciplinas requeridas (procesos,
+eléctrico, mecánico, de instrumentación y control y los que se requieran según sea
+el caso; en las instalaciones de BRINSA en CAJICA, CUNDINAMARCA, COLOMBIA.
+Durante la etapa del start-up de la Planta de tratamiento de aguas residuales
+industriales, los ingenieros responsables por parte del PROVEEDOR deberán tener
+disponibilidad para atender consultas o eventualidades las 24 horas en el proceso
+de arranque. Si se considerara técnicos extranjeros, en su cotización se debe incluir
+un traductor para resolver los inconvenientes causados por el idioma.
+
+16. INTERVENTORÍA
+
+BRINSA o su representante tramitarán todas las órdenes y asuntos relativos al
+desarrollo de las obras con el representante que designe el Proveedor.
+
+Las determinaciones tomadas por BRINSA o su representante deberán ser
+contestadas dentro de los tres (3) días hábiles. En caso de haber no tenerse
+respuesta escrita por parte del Proveedor se dará por aceptada.
+
+17. ACEPTACION DE LOS TRABAJOS
+
+El Proveedor y el BRINSA suscribirán el acta de aceptación correspondiente una vez
+se cumplan las especificaciones estipuladas en este pliego. El Proveedor una vez
+termine la sintonización y ajustes de condiciones de operación deberá notificar con
+al menos una (1) semana de anticipación para realizar la corrida de prueba de la
+planta.
+
+18. SEGURIDAD INDUSTRIAL SALUD OCUPACIONAL Y MEDIO AMBIENTE
+
+     El Proveedor deberá incluir en su equipo de trabajo personal con idoneidad,
+         conocimientos y experiencia en la ejecución de la seguridad industrial, salud
+         ocupacional y medio ambiente.
+
+     El personal del Proveedor deberá recibir la inducción obligatoria en materia
+         de Seguridad Industrial y Medio Ambiente conforme a la política del BRINSA
+         para este proyecto.
+
+     El personal debe entregar copia del pago de la seguridad social cada mes.
+
+                                                              18
+PROYECTO:  P2509                     DISEÑO DE INGENIERIA  CODIGO:    P2509-PR-ESP-001
+                         INGENIERÍA CONCEPTUAL & BASICA-   REVISION:  UNO (1)
+                                                           FECHA:     MARZO 27 DE 2026
+                                         PROYECTO PTARIT   ELABORO:    C. OTERO
+                                                           REVISO:    H. ROSERO
+                  SUMINISTRO DE PLANTA DE TRATAMIENTO DE   APROBO:    R. MONTALVO
+                          AGUAS RESIDUALES INDUSTRIALES
+
+            El Proveedor deberá dotar al personal con todos los elementos de protección
+               personal requeridos para la ejecución de los trabajos de conformidad con las
+               políticas para un buen manejo del proyecto que permita eliminar riesgos de
+               accidentes y mantener un buen ambiente de trabajo.
+
+            Todos los desperdicios sólidos generados durante el desarrollo del proyecto
+               deben aglutinarse en sitios provisionales desde el cual el BRINSA llevará a
+               cabo la disposición respectiva.
+
+            El personal Proveedor debe cumplir con el manual de contratación externa
+               entregado por el BRINSA.
+
+            Se solicita tener en cuenta por parte del Proveedor que todas las personas
+               que trabajen a una altura mayor de 1.5 m o a una profundidad mayor de 1.5
+               m, la certificación para realizar trabajos en alturas.
+
+            Los equipos de corte y soldadura (equipos de oxicorte como soldadores
+               eléctricos) deben estar certificados y con todos los dispositivos de seguridad.
+
+            Es prohibido que el personal entre alicorado o bajo los efectos de sustancias
+               alucinógenas (PSA).
+
+            Es prohibido que el personal fume en el área de trabajo.
+
+19. PROTOCOLO DE BIOSEGURIDAD EMPRESAS CONTRATISTAS
+
+     Para el ingreso a la planta el personal debe portar gafas de seguridad y tapa
+        bocas, estos elementos los deben tener de manera permanente en el site.
+
+     Deben seguir las recomendaciones de aislamiento, por tal motivo tanto al
+        ingreso como a la salida de portería encontraran líneas amarillas en el piso
+        que nos indican la distancia que deben tomar en las filas.
+
+     Lavado de manos antes del ingreso a la planta.
+     Toma de temperatura en portería, si el trabajador ha presentado síntomas
+
+        gripales o fiebre, debe reportarlo al personal de salud en el ingreso al site.
+     Entrega de tapabocas al personal contratista, esta entrega la debe hacer 1
+
+        representante de cada firma, el cual debe hacer su debido lavado de manos
+        previo y portar guantes de látex para hacer la entrega de dicho insumo.
+     El trabajador debe realizar higiene de sus manos antes y después de realizar
+        cambio del tapabocas, lo pueden hacer con alcohol líquido, en gel o lavado de
+        manos con agua y jabón.
+     Se deben realizar 3 cambios de tapabocas por tumo (ingreso, comida y
+        salida), realizando la respectiva higiene de manos previo a cada cambio.
+     Los tapabocas deben depositarse en una bolsa que debe ser exclusiva para la
+        eliminación de los mismos.
+
+                                                             19
+PROYECTO:  P2509                     DISEÑO DE INGENIERIA  CODIGO:    P2509-PR-ESP-001
+                         INGENIERÍA CONCEPTUAL & BASICA-   REVISION:  UNO (1)
+                                                           FECHA:     MARZO 27 DE 2026
+                                         PROYECTO PTARIT   ELABORO:    C. OTERO
+                                                           REVISO:    H. ROSERO
+                  SUMINISTRO DE PLANTA DE TRATAMIENTO DE   APROBO:    R. MONTALVO
+                          AGUAS RESIDUALES INDUSTRIALES
+
+            A la hora del almuerzo, personal de salud ocupacional se encuentra en las
+               diferentes zonas autorizadas, realizando toma de temperatura e higiene de
+               manos con alcohol en gel.
+
+            Se debe cumplir con los horarios establecidos a cada firma contratista para la
+               toma de alimentos en los casinos.
+
+            Sólo se autorizan 2 personas por mesa en la carpa blanca y 1 persona por
+               mesa en el casino, para la toma de alimentos.
+
+            Las herramientas de trabajo deben ser sanitizadas con insumo de libre
+               elección de la empresa contratista. (Alcohol al 70º/o, hipoclorito o agua y
+               jabón). Este procedimiento debe ser realizado mínimo 2 veces al día y deben
+               dejar registro diario.
+
+            No se permiten las reuniones en los contenedores, pasillos o diferentes zonas
+               de la planta, en donde no se garantice la distancia de mínimo 2m entre cada
+               persona.
+
+            Realizar la encuesta virtual al finalizar cada jornada laboral.
+
+20. ENTREGABLES DE LA OFERTA
+
+Se requiere que en la oferta se indiquen las siguientes características de los
+equipos:
+
+ Vida útil esperada.
+ Para cada condición de agua de entrada indicada (mínima, máxima y promedio)
+ Caracterización de agua de salida se espera
+ Hoja técnica (Datasheets) de diseño
+ Indicar país de fabricación y fabricante
+ Variables fisicoquímicas que se recomienda medir de forma continua a lo largo
+
+    del proceso de tratamiento, para garantizar óptimo monitoreo del desempeño
+ Costos estimados de operación anual. Costo de compra de refaccionamiento
+
+    requerido para dos (2) años de operación.
+ Costos de los consumibles de operación
+ Layout de la planta
+ Diagramas de proceso
+
+     P&ID (Diagrama de tubería e instrumentación).
+     PFD (Diagrama de Flujo de Proceso).
+     AGE (Arreglo General de Equipos).
+
+Considerar mínimo dos (2) revisiones a los dibujos.
+
+El equipo deberá ser suministrado con la siguiente documentación de proceso:
+
+                              20
+PROYECTO:  P2509                     DISEÑO DE INGENIERIA  CODIGO:    P2509-PR-ESP-001
+                         INGENIERÍA CONCEPTUAL & BASICA-   REVISION:  UNO (1)
+                                                           FECHA:     MARZO 27 DE 2026
+                                         PROYECTO PTARIT   ELABORO:    C. OTERO
+                                                           REVISO:    H. ROSERO
+                  SUMINISTRO DE PLANTA DE TRATAMIENTO DE   APROBO:    R. MONTALVO
+                          AGUAS RESIDUALES INDUSTRIALES
+
+ Narrativa de descripción del proceso
+ Diagrama de flujo de proceso (PFD)
+ P&ID de acuerdo con normas ISA
+
+Fichas técnicas de equipos principales.
+
+ Balance de masa y energía
+ Listado de efluentes y caracterización
+ Listado de tie-ins para interconexión.
+ Listado de insumos y consumibles requeridos para la operación: cantidades y
+
+    caracterización
+ Listado de servicios requeridos para operación (aire comprimido, vapor, agua,
+
+    comunicaciones, etc)
+
+21. ENTRAGABLES PROVEEDOR SELECCIONADO
+
+21.1. REQUERIMIENTOS MECÁNICOS
+
+         A. PLANOS
+
+        Lay out de equipos
+        Plano de ubicación y dimensiones de pedestales y bases civiles para
+
+            equipos requeridos para montaje
+        Planimétricos de tuberías y válvulas
+        Isométricos de tuberías
+        Típicos de montaje utilizados.
+        Planos As-Built
+
+         B. DOCUMENTOS
+
+        Manuales de operación y mantenimiento del equipo principal
+        Manuales de operación y mantenimiento de equipos componentes
+        Listado de cargas para diseño de bases civiles
+        Listado de equipos, tuberías y válvulas suministrados
+        Datasheets de componentes y válvulas suministrados
+        Datasheet de equipos mecánicos instalados (propios y de terceros).
+
+                                         21
+PROYECTO:  P2509                     DISEÑO DE INGENIERIA  CODIGO:    P2509-PR-ESP-001
+                         INGENIERÍA CONCEPTUAL & BASICA-   REVISION:  UNO (1)
+                                                           FECHA:     MARZO 27 DE 2026
+                                         PROYECTO PTARIT   ELABORO:    C. OTERO
+                                                           REVISO:    H. ROSERO
+                  SUMINISTRO DE PLANTA DE TRATAMIENTO DE   APROBO:    R. MONTALVO
+                          AGUAS RESIDUALES INDUSTRIALES
+
+           21.2. REQUERIMIENTOS ELÉCTRICOS
+
+           Certificado RETIE de tableros
+           Pruebas FAT
+           Pruebas SAT
+
+           A. PLANOS
+
+            Unifilares de la instalación
+            Planimétricos de ubicación de tableros de fuerza y control, equipos y
+
+               motores
+            Planimétricos de ruteo de bandejas y/o tuberías
+            Planos de distribución interna de tableros
+            Planos de conexionado de tablero
+            Listado de motores
+            Listado de cargas eléctricas
+            Listado de cables
+            Planos As- Built
+
+           21.3. REQUERIMIENTOS INSTRUMENTACIÓN Y CONTROL (I&C)
+
+            Las válvulas e instrumentos deberán estar rotulados en campo de acuerdo
+               con lo indicado en los P&ID con placa metálica.
+
+            El equipo debe tener su propio sistema de control y tener la posibilidad
+               de comunicación con el sistema de monitoreo de la planta de
+               tratamiento de aguas
+
+            El suministro de I&C deberá cumplir la siguiente normatividad (CUAL ES
+               LA QUE REQUIERE EL BRINSA).
+
+            Documento de narrativa de control
+            Manual de mantenimiento de los equipos suministrados
+            Manual operativo de los equipos suministrados
+            Listado de elementos y componentes (serial y/o número de parte
+
+               del fabricante) del sistema de control
+            Listado de cables de control
+            Listado de instrumentos y válvulas de control
+            Cuadro de Interlocks y permisivos
+            Data sheets de instrumentos
+            Data sheets de equipos de control.
+
+                                          22
+PROYECTO:  P2509                     DISEÑO DE INGENIERIA  CODIGO:    P2509-PR-ESP-001
+                         INGENIERÍA CONCEPTUAL & BASICA-   REVISION:  UNO (1)
+                                                           FECHA:     MARZO 27 DE 2026
+                                         PROYECTO PTARIT   ELABORO:    C. OTERO
+                                                           REVISO:    H. ROSERO
+                  SUMINISTRO DE PLANTA DE TRATAMIENTO DE   APROBO:    R. MONTALVO
+                          AGUAS RESIDUALES INDUSTRIALES
+
+           A. PLANOS
+
+            Arquitectura del sistema de control
+            Planimétricos de ubicación de tableros de control, instrumentos y equipos
+
+               de control.
+            Plano de típicos de montaje
+            Diagramas de control.
+            Planos de conexionado de tableros de control.
+            Planos As- Built
+
+           B. CERTIFICADOS.
+
+            Certificados de normativas y certificados de licencia (si los tiene).
+            Certificados de calibración de instrumentos y válvulas de control
+
+               (los suministrados por el fabricante del equipo al momento de la compra).
+
+22. COSTOS DE ELABORACIÓN DE LA OFERTA
+
+El OFERENTE interesado en presentar oferta asume por su propia cuenta y riesgo
+todos los costos y gastos que se incurran. El BRINSA no reconocerá ni asumirá
+responsabilidad alguna por este concepto.
+
+23. PROCEDIMIENTO DE ASEGURAMIENTO DE CALIDAD DEL
+     SUMINISTRO
+
+El Proveedor deberá demostrar que cuenta con un Procedimiento de Aseguramiento
+de Calidad aplicable a las actividades que desarrollará durante el presente proyecto.
+Hacen parte de este proceso:
+
+          Control de documentos y dibujos.
+          Control de Materiales (Recepción e Inventario).
+          Registro de pruebas especiales requeridas en el proceso (NDT,
+
+              estanqueidad, etc.)
+          Registro y corrección de no conformidades
+
+Todos los registros harán parte de los entregables al final de la obra.
+
+Los siguientes documentos hacen parte del alcance y deberán ser suministrados por
+el Proveedor:
+
+                                                              23
+PROYECTO:  P2509                     DISEÑO DE INGENIERIA  CODIGO:    P2509-PR-ESP-001
+                         INGENIERÍA CONCEPTUAL & BASICA-   REVISION:  UNO (1)
+                                                           FECHA:     MARZO 27 DE 2026
+                                         PROYECTO PTARIT   ELABORO:    C. OTERO
+                                                           REVISO:    H. ROSERO
+                  SUMINISTRO DE PLANTA DE TRATAMIENTO DE   APROBO:    R. MONTALVO
+                          AGUAS RESIDUALES INDUSTRIALES
+
+            Plano del conjunto de la planta de tratamiento de aguas, impreso y digital
+               formato dwg.
+
+            Hoja de datos de la planta de tratamiento de aguas
+            Diseño detallado de todas las disciplinas de la planta de tratamiento de
+
+               aguas, se deberá entregar una copia dura (impresa) y una copia digital en
+               archivos modificables.
+            Manual de Operación en Idioma Español.
+            Manual de Mantenimiento en Idioma Español.
+            Procedimiento de almacenaje.
+            Packing list por cada despacho que se realice.
+            Dossier del cierre del proyecto en Idioma Español.
+
+Adicionalmente se requiere que en la oferta se indiquen las siguientes
+características del equipo:
+
+            Vida útil esperada
+            Para cada condición de agua de entrada indicada (mínima, máxima y
+
+               promedio)
+            Caracterización de agua de salida se espera
+            Hoja técnica (data sheet) de diseño
+            Indicar país de fabricación y fabricante
+            Variables fisicoquímicas que se recomienda medir de forma continua a lo
+
+               largo del proceso de tratamiento, para garantizar óptimo monitoreo del
+               desempeño
+            Costos estimados de operación anual.
+            Costo de compra de refaccionamiento requerido para dos (2) años de
+               operación.
+            Costos de los consumibles de operación
+            Layout de la planta
+            Diagrama de proceso
+
+24. TIEMPO DE EJECUCIÓN
+El tiempo total para iniciar la puesta en marcha de la planta es de XX meses a partir
+de la orden de pedido.
+El tiempo máximo para el suministro equipos, partes, accesorios e instrumentos es
+de XX meses a partir de la orden de pedido.
+
+                                                              24
+PROYECTO:  P2509                     DISEÑO DE INGENIERIA  CODIGO:    P2509-PR-ESP-001
+                         INGENIERÍA CONCEPTUAL & BASICA-   REVISION:  UNO (1)
+                                                           FECHA:     MARZO 27 DE 2026
+                                         PROYECTO PTARIT   ELABORO:    C. OTERO
+                                                           REVISO:    H. ROSERO
+                  SUMINISTRO DE PLANTA DE TRATAMIENTO DE   APROBO:    R. MONTALVO
+                          AGUAS RESIDUALES INDUSTRIALES
+
+25. DOCUMENTACIÓN PARA EL CONTRATO (DEFINIR BRINSA)
+26. GARANTÍAS (DEFINIR ALCANCE POR EL BRINSA)
+
+27. PRESENTACIÓN DE LA OFERTA
+
+La presentación de la Oferta debe contener el nombre y dirección comercial de la
+firma y debe ser suscrita por el representante legal de la misma.
+
+El Vendedor deberá mostrar claramente en su cotización los términos de pago, ya
+sea la forma propuesta o la sugerida por el Fabricante; en la moneda(s) que se
+harán los pagos.
+
+Los términos de pago son 60 días fecha de radicación de factura aceptada.
+
+Los documentos que deben anexarse con la oferta son:
+
+          Cronograma maestro en Microsoft Project 2010 o superior
+          Organigrama del personal asignado para el proyecto
+          Estados financieros de los dos (2) últimos años 2024-2025.
+          Hojas de vida del personal directivo del proyecto
+          Costos de hora/hombre del personal técnico para la etapa de puesta en
+
+              marcha
+          Experiencia especifica de la firma en proyecto similares al ofertado
+
+28. LICENCIAS DE IMPORTACION (DEFINIR BRINSA)
+
+29. EMBALAJE Y TRANSPORTE
+
+Con respecto al embalaje y transporte del material prefabricado, todas las partes de
+la estructura deben prepararse adecuadamente y cargarse en tal forma que se
+protejan de cualquier daño, pérdida o corrosión durante el transporte y
+almacenamiento.
+
+El cargue debe ser ejecutado lo más cuidadosamente posible, de manera que se
+eviten al máximo deformaciones peligrosas del material. La manipulación se
+efectuará con eslingas revestidas de lona, para evitar el daño de la pintura.
+
+Para efectos del transporte, el Contratista deberá tener en cuenta las características
+de las vías (ancho, gálibos, etc.) y de los medios de transporte, con el objeto de
+determinar el máximo tamaño de las piezas a prefabricar y a transportar.
+
+                                                              25
+PROYECTO:  P2509                     DISEÑO DE INGENIERIA  CODIGO:    P2509-PR-ESP-001
+                         INGENIERÍA CONCEPTUAL & BASICA-   REVISION:  UNO (1)
+                                                           FECHA:     MARZO 27 DE 2026
+                                         PROYECTO PTARIT   ELABORO:    C. OTERO
+                                                           REVISO:    H. ROSERO
+                  SUMINISTRO DE PLANTA DE TRATAMIENTO DE   APROBO:    R. MONTALVO
+                          AGUAS RESIDUALES INDUSTRIALES
+
+Todas las partes de las estructuras de plataforma deben transportarse desarmadas.
+Los paquetes deben atarse en forma segura, con zunchos aplicados bajo tensión y
+de suficiente resistencia para que se mantengan bien atados durante el cargue,
+transporte y descargue.
+
+Para su embalaje, todos los elementos rectos de las estructuras de las plataformas
+y soportes deben ser zunchados y colocados en paquetes marcados con el número
+de identificación del elemento.
+
+Las platinas de tamaño regular y en general posiciones que no se presten para ser
+atados en paquetes deben ser empacadas separadamente en cajas de madera.
+
+Los pernos, tuercas y arandelas corrientes y de presión, deben ser empacados en
+juegos debidamente ensamblados, en cajas de madera, luego de haberse
+introducido en sacos de suficiente resistencia para que mantengan el contenido
+seguro en caso de ruptura de la caja. La rosca de las tuercas debe cubrirse
+previamente con un lubricante que la proteja.
+
+Las tuercas y pernos sueltos, así como los juegos ya ensamblados deben ser
+empacados en cajas diferentes, las cuales deben ser marcadas cuidadosamente al
+menos en dos lugares con pintura resistente al agua, mostrando el número del
+plano y el tipo y calidad de las tuercas y tornillos contenidos. Cada saco se debe
+marcar indicando las piezas que contiene, de acuerdo a las listas de empaque.
+
+Como norma, cada caja contendrá un solo tipo de tornillo y/o tuerca. Así mismo, las
+cajas deben tener un peso no mayor a 70 Kg.
+
+El empaque, manejo y carga para transporte,    de todos    los elementos que
+conforman la estructura se debe realizar bajo  control y   responsabilidad del
+Contratista.
+
+30. INSPECCIÓN
+
+Todo material y/o equipo estará sujeto a inspección por el BRINSA o su
+representante. Cuando el BRINSA lo considere necesario, el fabricante debe
+otorgar facilidades para el inspector (oficina y escritorio para las visitas técnicas).
+
+El BRINSA, se reserva el derecho de inspeccionar o no el material y/o equipo en las
+instalaciones del fabricante.
+
+En cualquiera de los casos el fabricante no estará exento de responsabilidad en el
+suministro del material y/o equipo de acuerdo a los requerimientos técnicos
+
+                                                              26
+PROYECTO:  P2509                     DISEÑO DE INGENIERIA  CODIGO:    P2509-PR-ESP-001
+                         INGENIERÍA CONCEPTUAL & BASICA-   REVISION:  UNO (1)
+                                                           FECHA:     MARZO 27 DE 2026
+                                         PROYECTO PTARIT   ELABORO:    C. OTERO
+                                                           REVISO:    H. ROSERO
+                  SUMINISTRO DE PLANTA DE TRATAMIENTO DE   APROBO:    R. MONTALVO
+                          AGUAS RESIDUALES INDUSTRIALES
+
+incluidos en las especificaciones y documentos relacionados. En todos los casos el
+vendedor entregara en idioma español al BRINSA, los protocolos de pruebas
+respectivos.
+
+31. IMPUESTOS(A VALIDAR POR EL BRINSA)
+
+Los impuestos que apliquen, se liquidaran de conformidad con las reglamentaciones
+vigentes al momento del pago.
+
+32. ADJUDICACIÓN (A VALIDAR POR EL BRINSA)
+
+El BRINSA se reserva el derecho de adjudicar la orden total o parcialmente.
+
+El BRINSA no está formulando una oferta comercial, por lo cual está en libertad de
+no celebrar el contrato, de pedir nuevas cotizaciones y además no está obligada a
+contratar con el mejor postor.
+
+33. ACUERDO DE CONFIDENCIALIDAD DEL PROVEEDOR(A VALIDAR POR EL
+    BRINSA)
+
+Toda la información contenida en esta Solicitud de Oferta y Términos de Referencia
+y sus anexos son propiedad de BRINSA considerados como confidenciales, por lo
+tanto el Proveedor se compromete a darle el manejo que corresponde.
+
+No está autorizada la reproducción parcial ni total de los documentos que
+constituyen la presente Solicitud y ha sido entregada al Proveedor con el único fin
+de brindarle información suficiente para la preparación de su propuesta. Todas las
+copias que se realicen de esta información deberán ser solicitadas por escrito y
+tener la autorización expresa de BRINSA
+
+Toda la información suministrada por al Proveedor será devuelta por este a la
+presentación de la oferta y se compromete a destruir cualquier copia que haya sido
+obtenida para la preparación de la Oferta.
+
+De igual forma, aún si el Proveedor decidiera no participar en la Oferta, deberá
+devolver la integridad de la información entregada por BRINSA.
+
+34. REUNIÓN DE ACLARACIÓN Y VISITA AL CAMPO (COMPLEMENTAR LOS
+    ESPACIOS POR PARTE DE BRINSA)
+
+El BRINSA realizará una reunión general y colectiva con los Proveedores invitados
+a ofertar con el fin de aclarar cualquier duda o pregunta que pudiera surgir en
+
+                                                              27
+PROYECTO:  P2509                     DISEÑO DE INGENIERIA  CODIGO:    P2509-PR-ESP-001
+                         INGENIERÍA CONCEPTUAL & BASICA-   REVISION:  UNO (1)
+                                                           FECHA:     MARZO 27 DE 2026
+                                         PROYECTO PTARIT   ELABORO:    C. OTERO
+                                                           REVISO:    H. ROSERO
+                  SUMINISTRO DE PLANTA DE TRATAMIENTO DE   APROBO:    R. MONTALVO
+                          AGUAS RESIDUALES INDUSTRIALES
+
+relación con la presente Solicitud. La asistencia a esta reunión y la visita al campo
+son de carácter obligatorio y una condición indispensable para poder ofertar.
+
+La visita se realizara el día xx de xxxxxx de xxxx en las instalaciones del BRINSA a
+las xx (los proponentes se presentaran oportunamente en la Planta). Favor
+coordinar con el Ing. xxxxxxxxxxx.
+
+El Proveedor podrá solicitar una reunión posterior para ampliar información que
+considere relevante, pero esta visita no suplirá la reunión de aclaración inicial
+
+35. FECHA Y SITIO DE ENTREGA DE LA OFERTA (COMPLEMENTAR LOS
+    ESPACIOS XXXX POR PARTE DEL BRINSA)
+
+La fecha máxima de presentación de propuestas (Técnica y comercial) será el xxxx
+a las xxxx una vez entregado el pliego de referencia con las especificaciones
+incluidas. No se aceptan propuestas por correo electrónico y la información que
+requerida algunos de los proponentes será compartida con los demás.
+
+La oferta se debe rotular de la siguiente forma:
+
+Dr. XXXXXXXX
+
+Ref. LICITACION SUMINISTRO DE LA PLANTA DE TRATAMIENTO DE AGUAS
+RESIDUALES PTARIT.
+
+                  28
+

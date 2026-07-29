@@ -1,0 +1,894 @@
+                              Empresa de Recuperación y Conservación Ambiental ERCA S.A.S Soluciones y
+                                                           Sistemas para la Ingeniería del Aguas
+
+                              PROCESO                 COTIZACIÓN
+
+                              FECHA EMISIÓN           FEBRERO 2024
+
+                              CÓDIGO                  ERCA – COD 001
+
+                              VERSIÓN        01 HOJA  1           DE                                       8
+
+Bogotá D.C., 8 julio de 2026                             COT-697-26
+
+Señores
+BRINSA
+La ciudad
+
+ REF. DISEÑO, CONSTRUCCION, SUMINISTRO, MONTAJE, COMISIONAMIENTO Y PUESTA EN
+ MARCHA DE LA PLANTA DE TRATAMIENTO DE AGUAS RESIDUALES INDUSTRIALES – CAJICA,
+
+                                               CUNDINAMARCA.
+
+Cordial Saludo:
+
+Atendiendo su amable solicitud, presentamos nuestra mejor oferta técnica y económica
+correspondiente al “diseño, construcción, suministro, montaje, comisionamiento y puesta en
+marcha de la planta de tratamiento de aguas residuales industriales – Cajicá, Cundinamarca”.
+
+Cualquier duda o inquietud adicional al respecto, con gusto será atendida con la mayor
+brevedadpor nuestro departamento Técnico – Comercial.
+
+Cordialmente
+Juan Camilo Bedoya Vásquez
+Director de proyectos
+
+             Av. Carrera 70 # 101-09 PBX: (57+1) 7024118 – www.ercasas.com.co – e.r.c.ambiental@gmail.com
+                                                               Bogotá D.C. – Colombia
+                                      Empresa de Recuperación y Conservación Ambiental ERCA S.A.S Soluciones y
+                                                                   Sistemas para la Ingeniería del Aguas
+
+                                         PROCESO                             COTIZACIÓN
+
+                                      FECHA EMISIÓN                 FEBRERO 2024
+
+                                         CÓDIGO                     ERCA – COD 001
+
+                                         VERSIÓN           01 HOJA  2                    DE   8
+
+1. BASES DE DISEÑO
+
+                                Tabla 1. Caudal de diseño  CARACTERÍSTICAS
+                                                                 0,5 LPS
+                     DESCRIPCIÓN
+                                                                25 m3/día
+Caudal de diseño
+
+                       Tabla 2. Condiciones del lugar
+
+Ubicación                                Municipio de Cajicá-Zipaquirá
+
+Altura sobre el nivel del mar            2605 msnm
+
+Presión atmosférica                      0,735 atm abs.
+
+Velocidad máxima del viento              14 km/h
+
+Humedad relativa promedio                78 %
+
+Temperatura ambiente promedio            14°C
+
+Clasificación sísmica                    Intermedia (según norma NSR-10)
+
+           Tabla 3. Caracterización efluente requerido para la salida PTARI
+
+                               Unidades        Valor medio Valor máximo
+
+Turbiedad                      NTU                         2,8               8,5
+
+pH                             -                           7,5               8,3
+
+Conductividad                  µS/cm                       538,4             1560
+
+Alcalinidad total              mg CaCO3/l                  0,5               2,8
+
+Calcio                         mg/l                        15,7              29,6
+
+Magnesio                       mg/l                        3,4               13,6
+
+Dureza total                   mg/l                        19,1              43,2
+
+Cloruros                       mg/l                        209,1    477,9
+
+Sólidos suspendidos mg/l                                   3,1               13,1
+
+Metales pesados                µg/l                        6,8               55,1
+
+Av. Carrera 70 # 101-09 PBX: (57+1) 7024118 – www.ercasas.com.co – e.r.c.ambiental@gmail.com
+                                                  Bogotá D.C. – Colombia
+                         Empresa de Recuperación y Conservación Ambiental ERCA S.A.S Soluciones y
+                                                      Sistemas para la Ingeniería del Aguas
+
+                         PROCESO                 COTIZACIÓN
+
+                         FECHA EMISIÓN           FEBRERO 2024
+
+                         CÓDIGO                  ERCA – COD 001
+
+                         VERSIÓN        01 HOJA  3           DE                                    8
+
+2. LINEA DE TRATAMIENTO
+
+El sistema de tratamiento propuesto para la PTARI está diseñado para procesar un caudal de 25
+metros cúbicos por día mediante un tren físico-químico y biológico avanzado, distribuido en las
+siguientes etapas secuenciales:
+
+ Etapa 1: Homogenización y Decloración Química (Foso de Hipoclorito)
+El agua residual cruda ingresa al Tanque de Reacción de Decloración. En este punto,
+mediante mezcla rápida mecánica y un lazo de control automatizado con sensores de ORP y
+pH, se dosifica Bisulfito de Sodio para neutralizar por completo los picos de cloro libre y
+proteger la carga bacteriana del sistema biológico posterior.
+
+ Etapa 2: Pretratamiento y Cribado Fino
+El efluente declorinado pasa a través de una unidad de cribado fino equipada con un tamiz
+rotativo automático en acero inoxidable para la retención y separación eficiente de sólidos
+gruesos, partículas suspendidas y fibras.
+
+ Etapa 3: Trampa de Grasas (Remoción por Gravedad)
+Inmediatamente después del cribado, el flujo ingresa a una unidad trampa de grasas. En esta
+estructura se reduce la velocidad del fluido para permitir que los aceites y grasas libres floten
+por diferencia de densidad y se queden retenidos en la superficie mediante pantallas
+deflectoras, evitando que pasen al sistema de bombeo y saturen las etapas posteriores.
+
+ Etapa 4: Tratamiento Primario mediante Flotación por Aire Disuelto (DAF)
+El agua acondicionada es bombeada hacia el sistema DAF mediante bombas centrífugas
+norma ANSI con motores de alta eficiencia IE4. Previo al ingreso, se dosifican coagulantes y
+floculantes en línea. En la celda de flotación, se inyecta aire presurizado que genera
+microburbujas, forzando a las grasas, aceites y natas químicas a flotar para ser removidos
+mecánicamente por el sistema de raspado superficial.
+
+ Etapa 5: Tratamiento Biológico Secuencial de Alta Carga (Bloque MBR)
+El agua clarificada del DAF entra al tren biológico modular de 40 metros cúbicos, dividida en
+cuatro cámaras conectadas en serie:
+
+o Cámara Anóxica: Zona de mezcla para procesos de desnitrificación.
+o Bioreactor de Pre-aireación: Aporte principal de oxígeno mediante un Aireador
+
+    Mecánico Sumergible de 25 HP para la degradación de la materia orgánica.
+o Tanque de Aireación Secundario: Ajuste de transferencia de oxígeno mediante
+
+    difusores de burbuja fina.
+o Tanque de Membranas de Ultrafiltración: Filtración por membranas que retiene
+
+    el 100% de la biomasa (lodo), extrayendo únicamente el agua tratada
+    (permeado) mediante una bomba de succión por vacío.
+
+Av. Carrera 70 # 101-09 PBX: (57+1) 7024118 – www.ercasas.com.co – e.r.c.ambiental@gmail.com
+                                                  Bogotá D.C. – Colombia
+                                Empresa de Recuperación y Conservación Ambiental ERCA S.A.S Soluciones y
+                                                             Sistemas para la Ingeniería del Aguas
+
+                                PROCESO                 COTIZACIÓN
+
+                                FECHA EMISIÓN           FEBRERO 2024
+
+                                CÓDIGO                  ERCA – COD 001
+
+                                VERSIÓN        01 HOJA  4           DE                            8
+
+ Etapa 6: Línea de Lodos y Deshidratación Mecánica
+Los lodos biológicos excedentes y las purgas del sistema son enviados al Tanque Digestor
+Aerobio para su estabilización y control de olores mediante aireación sumergible.
+Posteriormente, pasan al Tanque Espesador de Lodos para concentrarlos por gravedad.
+Finalmente, una bomba de cavidad progresiva o diafragma alimenta el Filtro Prensa, donde
+se realiza la separación mecánica, obteniendo tortas de lodo seco listas para disposición final
+y retornando el agua sobrante al inicio de la planta.
+
+2.1. Sistema de homogenización
+
+Este sistema recibe el flujo regulado proveniente de la etapa de almacenamiento principal con
+el objetivo de amortiguar y estabilizar por completo las variaciones fisicoquímicas y de carga
+contaminante del agua residual antes de ingresar al proceso de clarificación. El tratamiento se
+lleva a cabo en un tanque vertical fabricado en fibra de vidrio con una capacidad nominal de
+veinticinco metros cúbicos (25 m³). Este depósito se encuentra equipado con un sistema de
+agitación mecánica de eje vertical que mantiene el efluente en movimiento constante para
+asegurar una mezcla completamente homogénea y evitar la sedimentación de los sólidos en
+suspensión. De igual manera, integra un sistema de aireación por inyección de aire para
+mantener condiciones óptimas en el efluente y evitar la generación de malos olores.
+Adicionalmente, el sistema incluye una etapa robusta de acondicionamiento químico mediante
+la dosificación automatizada de reactivos que comprende tanques de preparación, agitadores y
+bombas dosificadoras dedicadas para la neutralización y el control preciso del pH. Todo el
+proceso está respaldado por instrumentación industrial para el monitoreo continuo de nivel y
+de las variables fisicoquímicas en línea, garantizando una operación automatizada y un efluente
+completamente estabilizado para optimizar la eficiencia de las unidades de tratamiento
+posteriores.
+
+2.2. Sistema de declaración química
+
+Neutralizar de manera eficiente las altas concentraciones de cloro libre residual provenientes
+del foso de la planta de hipoclorito. Esto garantiza la protección absoluta de las membranas del
+reactor biológico ubicado aguas abajo, evitando su degradación prematura.
+
+Tanques de Reacción y Recepción Temporal:
+     Un tanque de tratamiento dedicado en fibra de vidrio o polietileno de alta densidad, con
+         una capacidad útil mínima diseñada para asegurar un tiempo de retención óptimo de
+         quince minutos.
+     Incluye un tanque complementario para la amortiguación y transferencia de esta
+         corriente específica.
+
+Sistema de Agitación Mecánica: Equipado con un agitador mecánico de eje vertical en acero
+inoxidable, diseñado para proporcionar una mezcla rápida y completamente homogénea del
+reactivo reductor con el efluente.
+
+Av. Carrera 70 # 101-09 PBX: (57+1) 7024118 – www.ercasas.com.co – e.r.c.ambiental@gmail.com
+                                                  Bogotá D.C. – Colombia
+Empresa de Recuperación y Conservación Ambiental ERCA S.A.S Soluciones y
+                             Sistemas para la Ingeniería del Aguas
+
+                                            PROCESO             COTIZACIÓN
+
+FECHA EMISIÓN                                                   FEBRERO 2024
+
+                                            CÓDIGO              ERCA – COD 001
+
+                                            VERSIÓN    01 HOJA  5           DE                      8
+
+Dosificación Química Automatizada: Sistema de dosificación automática de bisulfito de sodio
+mediante bomba de membrana regulada. El caudal de dosificación se controla automáticamente
+en tiempo real mediante un lazo cerrado.
+
+Instrumentación y Control Integrado: Conjunto de sensores y transmisores industriales en línea
+para la medición continua de potencial de oxidorreducción y pH, asegurando que el efluente
+reduzca el cloro libre a valores seguros antes de salir del sistema.
+
+2.3. Sistema de recepción y almacenamiento
+
+Este sistema constituye el punto de entrada y amortiguación hidráulica inicial de toda la planta
+de tratamiento. Su función principal es unificar de manera segura las corrientes de agua cruda
+previamente tratadas en la etapa de decloración química con los efluentes procedentes de los
+lavados generales de la producción, estabilizando los volúmenes para garantizar un suministro
+controlado hacia las fases posteriores. El almacenamiento se realiza en un tanque vertical
+fabricado en fibra de vidrio, diseñado con una capacidad nominal de treinta metros cúbicos (30
+m³), lo que permite absorber de manera eficiente las variaciones de caudal y mantener un
+colchón hidráulico óptimo para la operación continua. Para la transferencia del efluente hacia
+las etapas de mezcla y homogenización, el sistema cuenta con un conjunto de bombeo industrial
+en configuración dúplex que trabaja de forma alternada. Todo el conjunto se encuentra
+automatizado mediante sensores para el monitoreo continuo de nivel en línea, los cuales
+controlan por completo el encendido y apagado de las bombas, previniendo reboses y
+protegiendo los equipos contra el funcionamiento en seco.
+
+2.4. Sistema de cribado y remoción de solidos gruesos
+
+Este sistema está diseñado para realizar la separación mecánica inicial de los sólidos suspendidos
+y materiales gruesos presentes en el agua residual bruta. Su función principal es interceptar y
+remover partículas, fibras y residuos de gran tamaño que puedan ingresar al tren de
+tratamiento, garantizando la protección física de los equipos rotativos, sistemas de agitación y
+tuberías ubicados aguas abajo. La unidad cuenta con una malla o criba de alta eficiencia
+fabricada en acero inoxidable que realiza la retención de los sólidos por gravedad o flujo
+continuo, permitiendo que el agua libre de obstrucciones físicas continúe hacia el proceso de
+homogenización. El sistema incluye un mecanismo para la recolección y acumulación temporal
+de los residuos extraídos, facilitando su posterior manejo como desecho sólido. Todo el conjunto
+está diseñado para operar de forma continua, minimizando los requerimientos de
+mantenimiento y asegurando la estabilidad operativa de las etapas posteriores de clarificación.
+
+Av. Carrera 70 # 101-09 PBX: (57+1) 7024118 – www.ercasas.com.co – e.r.c.ambiental@gmail.com
+                                                  Bogotá D.C. – Colombia
+                      Empresa de Recuperación y Conservación Ambiental ERCA S.A.S Soluciones y
+                                                   Sistemas para la Ingeniería del Aguas
+
+                      PROCESO                                               COTIZACIÓN
+
+                      FECHA EMISIÓN                                         FEBRERO 2024
+
+                      CÓDIGO                                                ERCA – COD 001
+
+                      VERSIÓN        01 HOJA                                6           DE     8
+
+2.5. Trampa de grasa
+
+Como tratamiento preliminar, se contempla la implementación de una trampa de grasas, con el
+fin de remover aceites, grasas y sólidos flotantes presentes en el agua residual. Esta unidad
+permite proteger las etapas posteriores del sistema, evitando obstrucciones y afectaciones en
+el proceso.
+
+El funcionamiento de la trampa de grasas se basa en la diferencia de densidades, permitiendo
+que las grasas y aceites asciendan a la superficie, mientras que los sólidos más pesados
+sedimentan en el fondo.
+
+Este proceso permite una reducción de grasas y aceites y sólidos sedimentables, mejorando las
+condiciones del agua para su tratamiento posterior. La eficiencia depende principalmente del
+tiempo de retención y del mantenimiento periódico de la unidad.
+
+                                                Tabla 4. Trampa de grasas
+
+                                                Tampa de grasa
+
+                      Tabla 5. Tratamiento Fisicoquímico - Planta compacta
+
+Geometría                            Rectangular
+
+Volumen                              2 m3
+
+Número de tanques                             1
+
+Material                             Fibra de vidrio
+
+Av. Carrera 70 # 101-09 PBX: (57+1) 7024118 – www.ercasas.com.co – e.r.c.ambiental@gmail.com
+                                                  Bogotá D.C. – Colombia
+        Empresa de Recuperación y Conservación Ambiental ERCA S.A.S Soluciones y
+                                     Sistemas para la Ingeniería del Aguas
+
+        PROCESO                                                          COTIZACIÓN
+
+        FECHA EMISIÓN                                                    FEBRERO 2024
+
+        CÓDIGO                                                           ERCA – COD 001
+
+        VERSIÓN                                    01 HOJA               7           DE            8
+
+2.6. Sistema de flotación por aire disuelto (DAF)
+
+La flotación por aire disuelto (DAF) es una forma muy efectiva para separar sólidos en suspensión
+y aceites emulsionados de los flujos de residuos industriales. Burbujas de aire microscópicas se
+producen durante el funcionamiento normal y se mezclan con el agua residual que contiene los
+contaminantes suspendidos. Las pequeñas burbujas se adhieren a las partículas en suspensión,
+lo queles da una flotabilidad positiva neta. Estos grupos boyantes de partículas y burbujas suben
+suavemente a la superficie las cuales se remueven por medio de una rasqueta.
+
+Tabla 6. Sistema de flotación por aire disuelto (DAF)
+
+IMAGEN                                             CARACTERISTICAS
+
+                                                   No de unidades: Una (1) unidad
+                                                   Material: Fibra de vidrio
+
+                                                   Control de nivel: si
+
+                                                   Rasqueta y tolva para retención: 1
+
+                                                   unidadBomba multifase encargada de
+
+                                                   generar saturación: 1 HP
+
+                                                   Bombas dosificadoras: 3 unidades
+
+                                                   Controlador Ph en línea: si
+
+                                                   Volumen: 3 m3
+
+La bomba de saturación lleva a cabo tres funciones simultáneamente de succión, la mezcla, la
+presurización ideal para DAF y aplicaciones de líquido a gas. Su rendimiento fiable da como
+resultado un sistema general muy estables. Esta permite una alta remoción de sólidos
+suspendidos, su instalación ocupa poco espacio, fácil mantenimiento y consumo de energía
+mínimo.
+
+IMAGEN  Tabla79. Bomba saturación (DAF)
+
+                                             CARACTERISTICAS
+
+                              Capacidad normal (L/min / m3/h): 22 / 1.3
+                              Presión succión (MPa / bar): -0,03 / -0,3
+                              Altura total (m / bar): 30 o 40 / 3 o 4
+                              Rango flujo de aire: (NL/min / Nm3/Hr):
+                              1,7/0,10
+                              Salida (KW/ HP): 0.75 KW / 1 HP
+                              Frecuencia: 60 Hz
+                              Velocidad: 3600 min.
+
+Av. Carrera 70 # 101-09 PBX: (57+1) 7024118 – www.ercasas.com.co – e.r.c.ambiental@gmail.com
+                                                  Bogotá D.C. – Colombia
+        Empresa de Recuperación y Conservación Ambiental ERCA S.A.S Soluciones y
+                                     Sistemas para la Ingeniería del Aguas
+
+        PROCESO                 COTIZACIÓN
+
+        FECHA EMISIÓN           FEBRERO 2024
+
+        CÓDIGO                  ERCA – COD 001
+
+        VERSIÓN        01 HOJA  8           DE                                                       8
+
+IMAGEN  Tabla 8. Medidor de pH en línea
+
+                                    CARACTERISTICAS
+
+             INSTRUMENTOS DE MEDIDA Y CONTROL
+             Entrada en tensión (15÷30 vcc) para congelar la medida
+             sistema de control remoto (hold)
+             Escalas de medida seleccionables mediante el menú́ de
+             programación se puede seleccionar la escala de medida
+             disponible, para garantizar una versatilidad operativa
+             con un único instrumento
+             El instrumento reconoce la solución tampón (pH/redox)
+             y completa la calibración suspendiendo la dosificación
+             (hold) e indicando el estado de eficiencia del electrodo
+             en %
+             Menú multilenguaje, protección menú, programaciones
+             mediante password, control de calidad de la sonda de
+             medida
+             Display digital de ledes azules de alta eficiencia, con 2
+             líneas de 16 caracteres, permite visualizar
+             simultáneamente 2 parámetros: Química y temperatura
+
+Una bomba dosificadora es un tipo de bomba cuyo objetivo es inyectar un químico líquido en
+cualquier tipo de fluido. Este químico se suele inyectar en pequeñas cantidades (bien por sus
+efectos en el proceso o por su coste), por lo que la bomba debe posibilitar un control preciso a la
+hora de la inyección. Esta siempre debe permitir el ajuste del caudal de una manera lineal y su
+diseño debe garantizar la reproductividad, la repetitividad y la presión del volumen desplazado
+
+IMAGEN  Tabla 9. Bombas dosificadoras
+
+                                       CARACTERISTICAS
+
+                   Bolas de cerámica fiabilidad de la dosificación y
+                   compatibilidad química, Diafragma de ptfe
+                   resistencia y compatibilidad con todos los
+                   productos químicos, Regulación manual del caudal
+                   0÷100 %; Válvula de purga manual, Montaje en
+                   pared con estribo de fijación (incluido), Bomba
+                   dosificadora electromagnética analógica con
+                   dosificación constante, con regulación del caudal
+                   mediante mando situado en el panel frontal, 2
+                   intervalos de caudal: 0÷20 % con selector en
+                   posición“p”, 0÷100 % con selector en posición “c”,
+                   micro interruptor interno, Led indicador de
+                   funcionamiento y predisposición para sonda de
+                   nivel
+
+Av. Carrera 70 # 101-09 PBX: (57+1) 7024118 – www.ercasas.com.co – e.r.c.ambiental@gmail.com
+                                                  Bogotá D.C. – Colombia
+                       Empresa de Recuperación y Conservación Ambiental ERCA S.A.S Soluciones y
+                                                    Sistemas para la Ingeniería del Aguas
+
+                       PROCESO                            COTIZACIÓN
+
+                       FECHA EMISIÓN                      FEBRERO 2024
+
+                       CÓDIGO                             ERCA – COD 001
+
+                       VERSIÓN                   01 HOJA  9                       DE             8
+
+2.7. Reactor MBR
+
+El MBR externo se define como el biorreactor de membrana donde tiene lugar el proceso de
+microfiltración. El MBR se compone a partir de un determinado número de módulos de
+membranas de fibra hueca tubulares, acopladas dentro de cartuchos.
+
+Este documento recoge las principales características técnicas, así como una descripción del
+funcionamiento y especificaciones del MBR. Para asegurar un resultado óptimo, así como
+funcionamiento estable del MBR.
+
+Descripción de un MBR
+
+El biorreactor de membrana (MBR) se define como el proceso de lodos activados en el que la
+separación sólida/líquido se realiza por microfiltración. Para ello este tratamiento combina un
+proceso de tratamiento biológico con una filtración por membrana hueca. Dichas membranas
+se encuentran externas del tanque de aireación en contacto directo con el licor mezcla. La
+filtración se produce del exterior al interior de la membrana siendo retenidos prácticamente la
+totalidad de los sólidos en suspensión y la biomasa, logrando de esta manera un permeado de
+gran calidad.
+
+Ventajas de los Biorreactores de membrana (MBR)
+
+Mediante la aplicación de la tecnología MBR se consigue las siguientes ventajas:
+
+a) Planta compacta:
+
+El proceso MBR típicamente maneja concentraciones de sólidos suspendidos en el licor mezcla
+(MLSS) en la gama de 8000 a 10.000 mg/L que son considerablemente mayores que procesos de
+lodos activos convencionales. La elevada concentración de MLSS permite que valores
+convencionales de carga orgánica puedan ser alcanzados con tiempos de residencia hidráulica
+muy inferiores.
+
+b) Expansibilidad:
+El equipo MBR es de naturaleza modular y por lo tanto permite la construcción o la extensión
+de planta que puede ser completada durante la vida del equipo.
+
+c) Operación simple:
+
+El proceso MBR usa membranas para realizar la separación sólido/líquido, por lo tanto, no hay
+exigencias para sedimentar el lodo, no habiendo necesidad por tanto de un sedimentador
+secundario o filtros de arena.
+
+d) Fiabilidad del proceso:
+La calidad del efluente de una membrana MBR no es susceptible a los picos hidráulicos u
+orgánicos que pueden afectar negativamente a la calidad del efluente.
+
+Av. Carrera 70 # 101-09 PBX: (57+1) 7024118 – www.ercasas.com.co – e.r.c.ambiental@gmail.com
+                                                  Bogotá D.C. – Colombia
+                          Empresa de Recuperación y Conservación Ambiental ERCA S.A.S Soluciones y
+                                                       Sistemas para la Ingeniería del Aguas
+
+                          PROCESO                 COTIZACIÓN
+
+                          FECHA EMISIÓN           FEBRERO 2024
+
+                          CÓDIGO                  ERCA – COD 001
+
+                          VERSIÓN        01 HOJA  10          DE                                           8
+
+e) Calidad del efluente:
+
+Una planta MBR puede alcanzar con la adición de una zona anóxica efluentes desnitrificados de
+alta calidad. La eliminación de fósforo se consigue fácilmente por medios biológicos y/o la
+adición de sales metálicas a las aguas de entradas o al licor mezcla.
+
+Cámara de filtración MBR
+
+En los últimos años se han desarrollado grandes avances técnicos en el tratamiento de aguas
+residuales, mejorando significativamente los procesos empleados en las PTARs.
+
+Este avance en la tecnología de tratamiento de aguas residuales se ha visto impulsado por unos
+requisitos cada vez más exigentes que deben cumplir las aguas regeneradas para ser
+reutilizadas.
+
+El proceso convencional de lodos activos en combinación con microfiltración ha demostrado en
+los últimos tiempos ser un método sostenible para reducir las cargas contaminantes, bacterias
+y virus, garantizando así un efluente de calidad estable con eliminación de un 99,99% de las
+bacterias presentes en el agua, cumpliendo así las más altas exigencias de vertido, no siendo
+necesario el empleo de decantadores para la separación sólido-líquido ni instalaciones de
+filtración con desinfección.
+
+             Av. Carrera 70 # 101-09 PBX: (57+1) 7024118 – www.ercasas.com.co – e.r.c.ambiental@gmail.com
+                                                               Bogotá D.C. – Colombia
+        Empresa de Recuperación y Conservación Ambiental ERCA S.A.S Soluciones y
+                                     Sistemas para la Ingeniería del Aguas
+
+        PROCESO                 COTIZACIÓN
+
+        FECHA EMISIÓN           FEBRERO 2024
+
+        CÓDIGO                  ERCA – COD 001
+
+        VERSIÓN        01 HOJA  11                         DE                                        8
+
+El proceso MBR aplica la tecnología de membranas de microfiltración externa en el lodo
+activado. Como resultado se obtiene un efluente que cumple con las más exigentes normativas
+de vertido actual, así como las futuras, siendo por tanto una inversión rentable de cara al futuro.
+
+La tecnología MBR combina el proceso de lodos activos con una separación sólido/líquido. El
+agua pretratada se airea en el reactor biológico aumentando la concentración de sólidos. La
+separación de partículas, bacterias y virus se lleva a cabo mediante membranas de
+microfiltración operadas mediante una bomba de succión que va extrayendo el permeado
+obtenido. Los decantadores secundarios, los filtros y la desinfección no son necesarios a la vez
+que se consigue un efluente de mayor calidad.
+
+El sistema consiste en un tanque exterior en el que se encuentran sumergidos de 1 a 5 cassettes
+de membranas de UF manteniendo una distancia determinada entre ellos.
+
+El agua ya tratada biológicamente llega por recirculación al MBR-K y partir de la aplicación de
+una diferencial de presión el agua pasa a través de la membrana.
+
+Para evitar el crecimiento de la capa de fouling sobre la superficie de la membrana y por tanto
+reduciendo la obtención de permeado, se provoca un flujo cruzado de aire mediante difusores
+de aire de burbuja gruesa, que lleva el propio cassettE incorporado.
+
+El equipo MBR-K se puede instalar en plantas de tratamiento ya existentes como ampliación o
+mejora o en plantas de nueva construcción. En definitiva, el MBR-K produce un efluente de alta
+calidad y reduce de forma considerable los requerimientos de espacio, al combinar las
+operaciones unitarias de aireación, clarificación secundaria y filtración en un solo proceso.
+
+IMAGEN  Tabla 10 Reactor anaerobio
+
+                                          CARACTERISTICAS
+
+        No de unidades: Una (1) unidad Material:
+        Fibra de vidrio
+        Escalera y plataforma de acceso Bombas
+        dosificadoras: 1 unidades
+        Volumen del reactor: 18 m3 aprox.
+        Volumen biológico: 13,5 m3 aprox.
+        Volumen de membranas: 4,5 m3 aprox.
+
+Av. Carrera 70 # 101-09 PBX: (57+1) 7024118 – www.ercasas.com.co – e.r.c.ambiental@gmail.com
+                                                  Bogotá D.C. – Colombia
+Empresa de Recuperación y Conservación Ambiental ERCA S.A.S Soluciones y
+                             Sistemas para la Ingeniería del Aguas
+
+PROCESO                 COTIZACIÓN
+
+FECHA EMISIÓN           FEBRERO 2024
+
+CÓDIGO                  ERCA – COD 001
+
+VERSIÓN        01 HOJA  12          DE                                                             8
+
+Dentro de la planta de tratamiento de agua residual el MBR constituye la unidad de filtración,
+donde se encuentran los módulos de membranas. La instalación en un tanque aparte y no
+integrado en el depósito biológico facilita las acciones de mantenimiento, así como las tareas de
+limpieza.
+
+Los Cassettes MBR se compone de dos partes: una carcasa superior constituida por cartuchos
+de membranas y una carcasa inferior difusora, encargada tanto de confinar el aire dentro como
+de asegurar un flujo de barrido ascendente. Cada membrana está conectada por medio de tubos
+de silicona a un colector donde se descarga todo el permeado que se produce en cada uno de
+los cartuchos de membranas. El Cassette lleva además incorporado un sistema de difusión de
+aire.
+
+Av. Carrera 70 # 101-09 PBX: (57+1) 7024118 – www.ercasas.com.co – e.r.c.ambiental@gmail.com
+                                                  Bogotá D.C. – Colombia
+        Empresa de Recuperación y Conservación Ambiental ERCA S.A.S Soluciones y
+                                     Sistemas para la Ingeniería del Aguas
+
+        PROCESO                                      COTIZACIÓN
+
+        FECHA EMISIÓN                                FEBRERO 2024
+
+        CÓDIGO                                       ERCA – COD 001
+
+        VERSIÓN                             01 HOJA  13          DE                           8
+
+        Tabla 11 Soplador
+
+IMAGEN                                      CARACTERISTICAS
+
+        Diámetro Conexión: 1,25"
+        Caudal: 130 m3/h
+        Máxima presión: 40 kPa
+        Potencia del motor: 1,5 kW [2,01 HP]
+        Tensión requerida: 220 V 0 440 V a 60 Hz
+        trifásico
+        Peso: 18 kg
+
+        Tabla 12 Difusores de burbuja fina
+
+IMAGEN                     CARACTERISTICAS
+
+        Material cuerpo: Polipropileno reciclado
+        Tipo: De disco de 9”
+        Flujo de diseño: Entre 2.5 y 5 SCFM
+        Membrana: EPDM con más de 10155 micro
+        orificios
+        Membrana intercambiable: Si
+        Caída de presión: 200 a 457 mm columna de
+        agua
+        Tipo de conexión: ¾” tipo NPT
+
+2.8. Sistema de espesamiento de lodos
+
+Este sistema está diseñado para realizar la concentración, homogenización y digestión
+preliminar de las corrientes de lodos fisicoquímicos y biológicos que son purgados de forma
+automática desde las unidades de clarificación y el reactor biológico de la planta. El
+almacenamiento y acondicionamiento se lleva a cabo en un tanque espesador vertical fabricado
+en fibra de vidrio, el cual funciona como un depósito acumulador temporal que garantiza una
+autonomía operativa mínima de diez horas continuas de retención. El equipo cuenta con un
+sistema de agitación de eje vertical para mantener la homogeneidad de la mezcla,
+complementado con un mecanismo de inyección de aire para evitar la descomposición
+anaerobia y el control de malos olores. Esta etapa permite separar por gravedad una fracción
+del agua sobrenadante para reducir el volumen total del lodo e incrementar el porcentaje de
+sólidos, preparando mecánicamente el subproducto para optimizar la eficiencia de la etapa
+posterior de filtración y deshidratación.
+
+Av. Carrera 70 # 101-09 PBX: (57+1) 7024118 – www.ercasas.com.co – e.r.c.ambiental@gmail.com
+                                                  Bogotá D.C. – Colombia
+                                           Empresa de Recuperación y Conservación Ambiental ERCA S.A.S Soluciones y
+                                                                        Sistemas para la Ingeniería del Aguas
+
+                                           PROCESO                      COTIZACIÓN
+
+                                           FECHA EMISIÓN                FEBRERO 2024
+
+                                           CÓDIGO                       ERCA – COD 001
+
+                                           VERSIÓN        01 HOJA       14          DE               8
+
+2.9. Filtro prensa
+
+ Estructura principal: El material de la estructura principal es Q345. El tamaño de la placa
+    final es de 500 * 500 mm, el tamaño de la placa de compresión es de 500 * 500 mm.
+    Diámetro del cilindro hidráulico es de 120 mm, 45 # tubería de acero sin costura, la distancia
+    de recorrido es de 300 mm.
+
+ Placa de filtro: El material de la placa de filtro es PP reforzado. El tamaño de la placa y el
+    marco es de 500 * 500 mm * 50 mm. El tamaño de la tela filtrante es de 550 * 550 mm.
+
+ Sistema hidráulico: 1 juego para cada filtro prensa.
+ Armario de control: vertical, grado de protección IP56. Las características de control
+
+    incluyen: incluyen: control automático del sistema hidráulico abrir y cerrar el cilindro
+    hidráulico mantenimiento automático de la presión del cilindro hidráulico.
+
+                    Tabla 13. Características filtro de prensa
+
+       CARACTERISTICAS TÉCNICAS                                 IMAGEN
+
+Área del filtro: 4 m²
+Tamaño placa del filtro: 500 x 500 mm
+Espesor de la torta del filtro: 30 mm
+Volumen cámara del filtro: 50 L
+Número de placas del filtro: 9 (incluye 1
+cabeza + 1 final)
+Presión de filtración: 6 bar
+Potencia del sistema hidráulico: 2.2 kw
+Voltaje: 380 V, 50 Hz
+Dimensiones: 2100 x 750 x 1300 mm
+
+2.10.  TABLERO ELECTRICO
+
+Se suministrará e instalará un tablero eléctrico de fuerza y control, constituido por un cofre
+metálico, fabricado a partir de la lámina de acero cold-rolled, donde irán alojados los
+arrancadores y demás elementos de control para el correcto funcionamiento del sistema de
+aireación y bombeo, así como el cableado respectivo, con tubería Conduit.
+
+                                                Tabla 14. Tablero eléctrico
+
+                                              TABLERO ELECTRICO
+
+       Av. Carrera 70 # 101-09 PBX: (57+1) 7024118 – www.ercasas.com.co – e.r.c.ambiental@gmail.com
+                                                         Bogotá D.C. – Colombia
+                                   Empresa de Recuperación y Conservación Ambiental ERCA S.A.S Soluciones y
+                                                                Sistemas para la Ingeniería del Aguas
+
+                                   PROCESO                     COTIZACIÓN
+
+                                   FECHA EMISIÓN               FEBRERO 2024
+
+                                   CÓDIGO                      ERCA – COD 001
+
+                                   VERSIÓN        01 HOJA      15          DE                       8
+
+3. OFERTA ECONÓMICA
+
+                             Tabla 15. Propuesta económica
+
+ITEM                  DESCRIPCION                 UNID. CANT.        VR. TOTAL
+                                                                   $ 931.814.920
+      Diseño, construcción, suministro, montaje,                   $ 931.814.920
+
+1 comisionamiento y puesta en marcha de la planta de Unidad 1
+     tratamiento de aguas residuales industriales –
+
+      Cajicá, Cundinamarca.
+
+                                                  *SUBTOTAL AIU
+
+*No incluye IVA
+
+**Incluye transporte
+
+4. FORMA DE PAGO
+
+La propuesta económica se presenta detallando claramente los términos de pago propuestos,
+la vigencia y la moneda de cotización de conformidad con la reglamentación fiscal vigente. Los
+términos de pago definitivos para la radicación y cancelación de las facturas aprobadas se fijan
+a un plazo de sesenta (60) días calendario contados a partir de la fecha de radicación formal de
+la factura debidamente aceptada por el cliente. Todos los costos y gastos incurridos en la
+estructuración, diseño preliminar y elaboración de la presente propuesta económica y técnica
+son asumidos en su totalidad por cuenta y riesgo del oferente.
+
+5. TIEMPO DE EJECUCIÓN
+
+El tiempo estimado para la ejecución total del proyecto es de ciento veinte (120) días calendario,
+contados a partir de la firma formal del contrato de adjudicación y el cumplimiento de las
+condiciones iniciales de ingeniería. El cronograma de trabajo se distribuye de la siguiente
+manera:
+
+     Sesenta (60) días para la entrega de la totalidad de los equipos en el sitio de la obra.
+     Treinta (30) días para el montaje mecánico, interconexión de tuberías e instalación del
+
+         sistema eléctrico y de control.
+     Treinta (30) días finales destinados al precomisionamiento, comisionamiento,
+
+         sintonización fina de la narrativa de control, optimización de dosificación y la
+         capacitación formal del personal de operación del cliente.
+
+6. ACOMPAÑAMIENTO TECNICO EN LA PUESTA EN MARCHA
+
+El montaje y las pruebas se ejecutarán en días hábiles; sin embargo, durante la etapa crítica de
+puesta en marcha de la planta, se garantiza el acompañamiento, supervisión técnica presencial
+y asistencia de ingeniería las veinticuatro (24) horas del día durante el primer mes de operación
+continua para asegurar la correcta estabilización del proceso biológico y físicoquímico.
+
+7. ENTREGABLES OBLIGATORIOS DE INGENIERIA
+
+Como entregable obligatorio de ingeniería y de forma previa al inicio de la fabricación o
+adquisición de cualquier component, se presentará ante el cliente toda la ingeniería de detalle
+para su respectiva revisión, comentarios y aprobación formal antes de iniciar la fabricación de
+acuerdo a la conformidad del cliente.
+
+      Av. Carrera 70 # 101-09 PBX: (57+1) 7024118 – www.ercasas.com.co – e.r.c.ambiental@gmail.com
+                                                        Bogotá D.C. – Colombia
+                                   Empresa de Recuperación y Conservación Ambiental ERCA S.A.S Soluciones y
+                                                                Sistemas para la Ingeniería del Aguas
+
+                                   PROCESO                 COTIZACIÓN
+
+                                   FECHA EMISIÓN           FEBRERO 2024
+
+                                   CÓDIGO                  ERCA – COD 001
+
+                                   VERSIÓN        01 HOJA  16                     DE               8
+
+8. VALIDEZ DE LA OFERTA
+
+La presente propuesta técnico-comercial tiene una validez legal de treinta (30) días calendario
+a partir de la fecha formal de su presentación y radicación ante el área de abastecimiento del
+cliente. Pasado este período, los precios, plazos de entrega y condiciones técnicas de suministro
+estarán sujetos a revisión y actualización por parte del oferente.
+
+9. SITIO Y CONDICIONES DE ENTREGA
+
+El lugar de entrega física e inspección de la totalidad de los equipos, materiales y sistemas
+mecánicos asociados al proyecto será la planta industrial del cliente, ubicada exactamente en el
+kilómetro 6 de la vía que conecta a los municipios de Cajicá y Zipaquirá, en el departamento de
+Cundinamarca. El transporte, embalaje pesado, protección contra la corrosión, aseguramiento
+de cargas mediante zunchos y cajas de madera debidamente rotuladas con pintura resistente al
+agua, así como el descargue cuidadoso utilizando eslingas revestidas de lona para proteger los
+acabados superficiales de pintura epóxica y pasivado, se realizarán bajo total costo y
+responsabilidad del contratista hasta el límite de batería acordado en las instalaciones.
+
+10. RESPONSABILIDAD DEL CLIENTE Y EXCLUSIONES DEL ALCANCE
+
+Se excluyen explícitamente del alcance de suministro del contratista y quedan bajo la total
+responsabilidad, gestión y costo del cliente los siguientes rubros:
+
+ La ejecución y construcción de la totalidad de las obras civiles requeridas para el soporte
+    del sistema de tratamiento (incluyendo caseta, bases, lechos de secado, excavaciones,
+    cimentaciones y el tanque de homogenización). El contratista entregará oportunamente
+    la ingeniería civil detallada, el listado de cargas mecánicas y las dimensiones exactas
+    necesarias para que el cliente ejecute dichas obras.
+
+ La disponibilidad y entrega a cero metros en el tablero de control de la acometida de
+    energía eléctrica industrial trifásica a cuatrocientos sesenta voltios (460 VAC) a sesenta
+    hercios (60 Hz).
+
+ El punto de suministro de agua cruda (punto hidráulico) con las condiciones de presión
+    y caudal mínimo que defina el diseño de ingeniería.
+
+ Las áreas físicas e infraestructura civil necesarias para el encerramiento de la planta, la
+    zona de descarga y almacenamiento seguro de insumos químicos, y el espacio físico
+    cubierto destinado para el laboratorio de análisis de aguas de la planta.
+
+ El suministro de un lugar limpio, techado y seguro para el almacenamiento temporal de
+    materiales, herramientas, así como el acceso a servicios básicos de higiene, baños y
+    bienestar para el personal de montaje.
+
+ La asignación de un equipo de operarios fijos y personal técnico disponible encargado
+    del tratamiento de agua para cada turno, las veinticuatro (24) horas del día, para recibir
+    la capacitación teórica y práctica de quince (15) días mínimos y acompañar el proceso
+    de arranque bajo la dirección del proveedor.
+
+Y en general todo aquello que no esté descrito claramente en la presente oferta.
+
+Av. Carrera 70 # 101-09 PBX: (57+1) 7024118 – www.ercasas.com.co – e.r.c.ambiental@gmail.com
+                                                  Bogotá D.C. – Colombia
+                                     Empresa de Recuperación y Conservación Ambiental ERCA S.A.S Soluciones y
+                                                                  Sistemas para la Ingeniería del Aguas
+
+                                                PROCESO           COTIZACIÓN
+
+                                     FECHA EMISIÓN                FEBRERO 2024
+
+                                                CÓDIGO            ERCA – COD 001
+
+                                                VERSIÓN  01 HOJA  17          DE                    8
+
+11. COSTOS ADICIONALES POR RETRASOS
+
+Si por causas ajenas al contratista (como la falta de obras civiles terminadas, ausencia de puntos
+hidráulicos o eléctricos a cero metros en el momento de dar inicio al montaje, o demoras en
+aprobaciones de seguridad) el tiempo de montaje es superior al cotizado, el cliente asumirá de
+forma directa los costos adicionales de los días del técnico, así como todos sus viáticos de
+transporte, alimentación y hospedaje.
+
+12. Garantías, Calidad e Inspección en Fábrica
+
+El contratista garantiza que el diseño y la fabricación de los equipos cumplen estrictamente con
+los estándares y códigos internacionales aplicables, incluyendo normas para tuberías,
+recipientes a presión y bombas centrífugas, reglamentación técnica de instalaciones eléctricas,
+y estándares para la instrumentación y sistemas de control automático. Todos los tableros
+eléctricos y de control serán plásticos y se suministrarán con su respectivo certificado de
+conformidad técnica y eléctrica exigido por la normativa nacional aplicable, aprobados para
+operar a la intemperie con su debida protección o cubierta simple contra la lluvia.
+
+13. Pruebas y Dossier de Calidad
+
+Previo al despacho de las unidades principales o contenerizadas, el cliente o su interventoría
+designada tendrán pleno derecho de realizar visitas técnicas de inspección visual, control de
+calidad de materiales y presenciar las pruebas funcionales en fábrica (Pruebas FAT), otorgando
+las facilidades de oficina necesarias en las instalaciones del fabricante. Una vez instalados los
+equipos en sitio y terminadas las pruebas de campo (Pruebas SAT), se ejecutará una corrida de
+prueba continua de funcionamiento y desempeño hidráulico y químico. El contratista entregará
+al finalizar los trabajos el dossier de calidad final del proyecto completamente en idioma
+español, el cual incluirá los manuales detallados de operación y mantenimiento, planos
+definitivos tal como fue construido (As-Built), hojas de datos de componentes de terceros,
+listado de motores y cables, certificados de calibración de instrumentos provistos por los
+fabricantes y los registros de pruebas de estanqueidad y ensayos no destructivos. La aceptación
+final de los trabajos se formalizará mediante la firma conjunta de un acta de entrega una vez se
+verifique el cumplimiento estricto de los parámetros fisicoquímicos del agua tratada exigidos
+por las licencias y normativas de vertimientos y reuso industrial. Y en general, se excluye todo
+aquello que no esté descrito claramente en la presente oferta.
+
+Av. Carrera 70 # 101-09 PBX: (57+1) 7024118 – www.ercasas.com.co – e.r.c.ambiental@gmail.com
+                                                  Bogotá D.C. – Colombia
+

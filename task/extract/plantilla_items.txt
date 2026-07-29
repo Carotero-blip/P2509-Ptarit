@@ -1,0 +1,189 @@
+=== HOJA 3: estructura de items (fila|A base/opc|C peso|D id|E ref|F sistema|G equipo|M material ref DML)
+3|0|0.025|1|5.2.1|Pretratamiento|Tamiz de Cepillo / Estructura Soporte / canales ductos|SS316L
+4|1|0.005|2|5.2.2|Decloración|Tanque de Decloración|FRP VE
+5|1|0.005|3|5.2.2|Decloración|Tanque preparación bisulfito|FRP VE
+6|1|0.005|4|5.2.2|Decloración|Agitador tanque bisulfito|Eje SS316L + Hélice SS316L
+7|1|0.005|5|5.2.2|Decloración|Agitador tanque decloración|Eje SS316L + Hélice SS316L
+8|1|0.005|6|5.2.2|Decloración|Bomba dosificadora bisulfito|PVDF o PP-H
+9|1|0.005|7|5.2.2|Decloración|Tubería dosificación química|PVDF
+10|1|0.005|8|5.2.2|Decloración|Válvulas químicas|PVC-U / PVDF
+11|1|0.005|9|5.2.2|Decloración|Analizador Cloro Residual|SS316L/PVDF
+12|1|0.005|10|5.2.2|Decloración|Instrumentacion|Partes húmedas SS316L
+13|1|0.005|11|5.2.2|Decloración|Tablero Eléctrico de Comando y Automacíon DECLORACION|SS316L
+14|1|=15%/23|12|5.2.3| Primario FQ|Tanque Homogenizacion|FRP VE o concreto revestido
+15|1|=15%/23|13|5.2.3| Primario FQ|DAF ECT-05 -Unidad paquete|SS316L
+16|1|=15%/23|14|5.2.3| Primario FQ|Flotador|SS316L
+17|1|=15%/23|15|5.2.3| Primario FQ|Sistema de Coagulación y Aireación - Vaso de reacción|SS316L
+18|1|=15%/23|16|5.2.3| Primario FQ|Bomba de Efluente Crudo - tk homogenizacion:|
+19|1|=15%/23|17|5.2.3| Primario FQ|Bomba Dosificadora de Corrección de pH:|
+20|1|=15%/23|18|5.2.3| Primario FQ|Bomba coagulante|PVDF
+21|1|=15%/23|19|5.2.3| Primario FQ|Bomba floculante|PVDF
+22|1|=15%/23|20|5.2.3| Primario FQ|Tanque coagulante|FRP VE o HDPE
+23|1|=15%/23|21|5.2.3| Primario FQ|Tanque lodos|FRP VE o concreto revestido
+24|1|=15%/23|22|5.2.3| Primario FQ|Bomba de Clarificado:|
+25|1|=15%/23|23|5.2.3| Primario FQ|Bomba de Lodo:|
+26|1|=15%/23|24|5.2.3| Primario FQ|Filtro de Arena|SS316L
+27|1|=15%/23|25|5.2.3| Primario FQ|Tanque de Clarificado:|
+28|1|=15%/23|26|5.2.3| Primario FQ|Tanque floculante|FRP VE o HDPE
+29|1|=15%/23|27|5.2.3| Primario FQ|Filtro-Colador de Línea:|
+30|1|=15%/23|28|5.2.3| Primario FQ|Tablero Eléctrico de Comando DAF|
+31|1|=15%/23|29|5.2.3| Primario FQ|Valvula de Nivel /Empaque / Tornillos|
+32|1|=15%/23|30|5.2.3| Primario FQ|Skid (Tarima) de Montaje:|
+33|1|=15%/23|31|5.2.3| Primario FQ|Valvulas sistema DAF /Empaque / Tornillos|
+34|1|=15%/23|32|5.2.3| Primario FQ|Tuberías y Accesorios sistema DAF|
+35|1|=15%/23|33|5.2.3| Primario FQ|Bomba de Drenaje:|
+36|1|=15%/23|34|5.2.3| Primario FQ|Filtro prensa|SS304 + placas PP
+37|1|=40%/15|35|5.2.4| Secundario Biológico (MBR)|Reactor biológico|Concreto revestido o SS316L
+38|1|=40%/15|36|5.2.4| Secundario Biológico (MBR)|Módulos membranas MBR|PVDF 
+39|1|=40%/15|37|5.2.4| Secundario Biológico (MBR)|Bomba Alimentacion|SS316L
+40|1|=40%/15|38|5.2.4| Secundario Biológico (MBR)|Difusores aireación|EPDM
+41|1|=40%/15|39|5.2.4| Secundario Biológico (MBR)|Soplador de Aire (Blower) – Para Difusores y Membranas|Carcasa fundición + internos SS316
+42|1|=40%/15|40|5.2.4| Secundario Biológico (MBR)|Bomba Permeado MBR|SS316L
+43|1|=40%/15|41|5.2.4| Secundario Biológico (MBR)|Tanque Sistema CIP MBR|PVC-U / PVDF
+44|1|=40%/15|42|5.2.4| Secundario Biológico (MBR)|Bomba Hipoclorito|PVDF
+45|1|=40%/15|43|5.2.4| Secundario Biológico (MBR)|Bomba Producto de Limpieza CIP|
+46|1|=40%/15|44|5.2.4| Secundario Biológico (MBR)|Instrumentación|
+47|1|=40%/15|45|5.2.4| Secundario Biológico (MBR)|Pasillo y Escalera|
+48|1|=40%/15|46|5.2.4| Secundario Biológico (MBR)|Tablero Eléctrico y de Automación - MBR|
+49|1|=40%/15|47|5.2.4| Secundario Biológico (MBR)|Tanque de Pulmón 02 (del Tratamiento biológico)|
+50|1|=40%/15|48|5.2.4| Secundario Biológico (MBR)|Valvulas Sistema  MBR /Empaque / Tornillos|HDPE PE100 SDR17
+51|1|=40%/15|49|5.2.4| Secundario Biológico (MBR)|Tuberías  y Aceesorios  Interconexion MBR|HDPE PE100 SDR17
+52|0|=30%/16|50|5.2.5|Desalinización EDR|Electrodos EDR - Stack EDR|PP / PVC industrial
+53|0|=30%/16|51|5.2.5|Desalinización EDR|Membranas EDR intercambio iónico|Membranas de intercambio iónico 
+54|0|=30%/16|52|5.2.5|Desalinización EDR|Tanque de Preparación de CIP (Limpieza Química) EDR|
+55|0|=30%/16|53|5.2.5|Desalinización EDR|Bomba alimentación EDR|SS316L
+56|0|=30%/16|54|5.2.5|Desalinización EDR|Bomba de Enjuague Electrodo|SS316L
+57|0|=30%/16|55|5.2.5|Desalinización EDR|Bomba rechazo EDR|SS316L
+58|0|=30%/16|56|5.2.5|Desalinización EDR|Bomba Dosificadora de Antiincrustante|
+59|0|=30%/16|57|5.2.5|Desalinización EDR|Bomba Dosificadora CIP Ácido|
+60|0|=30%/16|58|5.2.5|Desalinización EDR|Bomba Dosificadora CIP Alcalino|
+61|0|=30%/16|59|5.2.5|Desalinización EDR|Tanque agua tratada|FRP VE o HDPE
+62|0|=30%/16|60|5.2.5|Desalinización EDR|Tanque rechazo|FRP VE
+63|0|=30%/16|61|5.2.5|Desalinización EDR|Tanque de Enjuague de Electrodo|
+64|0|=30%/16|62|5.2.5|Desalinización EDR|Valvulas Sistema EDR  /Empaque / Tornillos|HDPE PE100 SDR17
+65|0|=30%/16|63|5.2.5|Desalinización EDR|Tuberías  y Aceesorios  Interconexion EDR|HDPE PE100 SDR17
+66|0|=30%/16|64|5.2.5|Desalinización EDR|Instrumentación de Campo EDR|SS316L/PVDF
+67|0|=30%/16|65|5.2.5|Desalinización EDR|Tablero Eléctrico y de Automación - PLC y Panel Control|NEMA 4X / SS316
+68|1|0.05|66|5.2.6|Generales|SUPERVISIÓN DE MONTAJE, ENTRENAMIENTO Y PUESTA EN MARCHA|
+69|1|0.025|67|5.2.6|Generales|INGENIERIA|
+
+=== Comentarios/notas de celdas en hoja 3:
+G11: [Comentario encadenado]
+
+Tu versión de Excel te permite leer este comentario encadenado; sin embargo, las ediciones que 
+H11: [Comentario encadenado]
+
+Tu versión de Excel te permite leer este comentario encadenado; sin embargo, las ediciones que 
+H36: [Comentario encadenado]
+
+Tu versión de Excel te permite leer este comentario encadenado; sin embargo, las ediciones que 
+H68: [Comentario encadenado]
+
+Tu versión de Excel te permite leer este comentario encadenado; sin embargo, las ediciones que 
+
+=== DESVIACIONES: todas las celdas no vacias (fila|col|valor)
+E1|DISEÑO DE INGENIERÍA
+K1|CODIGO:
+M1|P2509-PR-EV-001
+K2|REVISION:
+M2|CERO (0)
+E3|INGENIERIA BASICA PTART
+K3|FECHA:
+M3|2026-07-10 00:00:00
+K4|ELABORO:
+M4|L-LONDOÑO
+E5|DESVIACIONES - EVALUACIÓN PTART
+K5|REVISO:
+M5|C.OTERO
+A6|PROYECTO
+D6|P2509
+K6|APROBO:
+M6|H. ROSERO
+B8|ID
+C8|CRITERIO
+D8|DESVIACION
+I8|COMENTARIO ADICIONAL
+B9|1
+C9|TECNOLOGIA
+D9|La propuesta presenta una definición adecuada del proceso, por lo cual es una solución conceptualmente sólida, con una línea de tratamiento apropiada para efluentes de productos de limpieza (Tamiz–DAF–MBR–EDR), pero requiere fortalecer la documentación para reducir el riesgo de la compra y operación.
+ •  Balance de masa completo (agua, lodos y sales). 
+ •  Balance de TDS, cloruros, sodio y conduct
+B10|2
+C10|ALCANCE / LIMITES DE BATERIA
+D10|Bloques obligatorios como "Opcionales": INCOMIX cotiza comercialmente el Pretratamiento (5.2.1), la Decloración (5.2.2), el Biológico MBR (5.2.4) y la Desalación EDR (5.2.5) como módulos opcionales. Sin embargo, contractualmente y de acuerdo con el diagrama del P&ID básico, estos bloques son indispensables para cumplir la normativa de vertido y los requisitos de agua de reúso en torres de enfriami
+B11|3
+C11|ALCANCE / LIMITES DE BATERIA
+D11|Los siguintes Equipos  estan EXCLUIDOS EN LA OFERTA:
+•	Decloración - Analizador Cloro Residual
+•	Primario FQ - Filtro prensa
+•	Primario FQ - Tanque Homogenizacion
+•	Primario FQ  - Tanque lodos
+•	Secundario Biológico (MBR) - Tanque de Pulmón 02 entrada MBR
+•	Desalinización EDR - Tanque de Pulmón 03 (del Tratamiento de desalación)
+•	Desalinización EDR - Tanque agua tratada
+•	Desalinización EDR - Tan
+I11|. Exclusión de Tanques Pulmón y otros varios tks: En el Ítem 8, el proponente excluye los tanques pulmón y de ecualización, transfiriendo su costo y la obra civil a BRINSA. Esto genera un riesgo crítico de interfaz, ya que el P&ID establece lazos de control automáticos y sensores de nivel integrados en estos tanques que deben conectarse directamente al PLC central de la planta.Confusión en Línea d
+B12|4
+C12|CALIDAD DEL AGUA SALIDA
+D12|Revisar los siguientes variables de control que son superiores a los valores de referencia para uso como agua de reposición torres de enfriamiento
+•	DQO	< 100 mg/L - (< 50 mg/L valor de referencia)
+•	DBO₅	< 50 mg/L - (< 25 mg/L valor de referencia)
+•	Sólidos Disuel Total (TDS) < 1100 mg/L - (< 500 mg/L valor de referencia)
+•	Nitrógeno Total< 40 mg/L - (< 5 mg/L valor de referencia)
+B13|9
+C13|CALIDAD DEL AGUA SALIDA
+D13|No indica valores para los siguintes variables de control 
+•	Dureza de Calcio (CaCO₃)
+•	Alcalinidad Total
+•	Sílice (SiO₂)
+•	Sulfatos (SO₄²⁻)
+•	Hierro Total (Fe)
+B14|5
+C14|MATERIALES
+D14|La especificación de materiales es insuficiente para una evaluación de ingeniería de detalle. Aproximadamente el 95% de los equipos críticos no tienen material de construcción explícitamente indicado, Para los tks debra indicar tipo de resina, espesor, norma de fabricación
+
+I14| - Desviacion  masiva por el uso de acero al carbón en zonas de alta corrosión y omisión sistemática de materiales en componentes internos e instrumentación.
+ - No se especifican los materiales de bombas, tanques y agitadores
+ - Tornillería Genérica: Dada la proximidad de la PTARIT a la planta de químicos y de hipoclorito de calcio, la atmósfera es altamente corrosiva. La oferta no especifica la t
+B15|6
+C15|ESPECIFICACIONES
+D15|Los siguientes Equipos  están SIN ESPECIFICACION EN LA OFERTA:
+•	Decloración - Tubería dosificación química
+•	Decloración - Válvulas químicas
+•	Primario FQ - Tanque coagulante
+•	Secundario Biológico (MBR) - Valvulas Sistema  MBR /Empaque / Tornillos
+•	Secundario Biológico (MBR) - Tuberías  y Aceesorios  Interconexion MBR
+•	Desalinización EDR - Electrodos EDR - Stack EDR
+•	Desalinización EDR - Valv
+B16|7
+C16|NORMAS
+D16|No se identifican normas de fabricación como ASTM, ASME, AWWA, ISO o EN para equipos y materiales, lo que dificulta verificar la calidad y durabilidad.
+
+B17|8
+C17|DOCUMENTOS
+D17|El porveedor durante la licitacion debera suministrar los siguinetes documentos:
+- Listado Vendors - procedencia.
+- La lista Completa de Equipo y sus materiales (MTO), 
+- Listado de Valvulas
+- Piping class de tubeiras y valvulas, 
+- Lista de instrumentos 
+- Especificaciones de materiales para validar la compatibilidad química y la vida útil esperada de la planta.
+- Balance de masa / PFD
+- Listado 
+B18|10
+C18|GARANTIAS
+D18|Garantía contractual de calidad del agua tratada para todos los parámetros del TR - El proveedor no detalla las garantias de funcionalidad de la planta como una unidad paquete para cumplir con la calidad del producto terminado.
+
+=== RESUMEN: caratula (col K,L,M,N filas 1-6)
+K1|CODIGO:
+M1|P2509-PR-EV-001
+K2|REVISION:
+M2|CERO (0)
+K3|FECHA:
+M3|2026-07-10 00:00:00
+K4|ELABORO:
+M4|L-LONDOÑO
+K5|REVISO:
+M5|C.OTERO
+K6|APROBO:
+M6|H. ROSERO
